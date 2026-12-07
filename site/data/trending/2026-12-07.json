@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-07",
+ "tab": "trending",
+ "status": "ok",
+ "model": "claude-haiku-4-5",
+ "prompt_version": "v2",
+ "temperature": 0.0,
+ "category_counts": {
+  "LLM·에이전트": 0,
+  "AI/ML (그 외)": 0,
+  "Web·Frontend": 0,
+  "DevTools·CLI": 0,
+  "Infra·Cloud·DevOps": 0,
+  "Data·DB": 0,
+  "Security": 0,
+  "Mobile·Desktop 앱": 0,
+  "학습자료": 0,
+  "기타": 12
+ },
+ "repos": [
+  {
+   "rank": 1,
+   "full_name": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "language": "C++",
+   "stars": 54449,
+   "forks": 6273,
+   "stars_today": 1170,
+   "topics": [],
+   "readme_excerpt": "Run powerful AI on your own computer. Chat, code and work with images, locally.\n\nModels · Install · Hardware · Tools ·\n\nFree, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed.\n\n# Models\n\nWe recommend ISTA-DASLab first, then Unsloth and other providers, where a compatible model fits.\n\nUnsloth: UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS.\n\nEvery pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory.\n\nStrata packs on Hugging Face\n\nCompare sizes, memory needs and compatibility.\n\nThe number in the name is the RAM the pack is made for.\n\nHy4-Flash packs on Hugging Face\n\n&nbsp; Qwen3.6-35B-A3B · Ornith-1.5-35B-A3B\n\nUnsloth: UD-Q4_K_XL, UD-Q6_K_XL, Q8_0. These are the currently documented packs for this model.\n\nOrnith AI (MIT): Q4_K_M, Q5_K_M, Q6_K, Q8_0. The same architecture and engine path as Qwen3.6-35B-A3B. Catalog entry from eSPiYa's patch.\n\nModel guide and compatibility · Ornith sizes and setup",
+   "readme_chars": 6376,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 2,
+   "full_name": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "description": "Bitcoin Core integration/staging tree",
+   "language": "C++",
+   "stars": 91791,
+   "forks": 39735,
+   "stars_today": 276,
+   "topics": [
+    "bitcoin",
+    "c-plus-plus",
+    "cryptocurrency",
+    "cryptography",
+    "p2p"
+   ],
+   "readme_excerpt": "Bitcoin Core integration/staging tree\n\nFor an immediately usable, binary version of the Bitcoin Core software, see\n\nWhat is Bitcoin Core?\n\nBitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built.\n\nFurther information about Bitcoin Core is available in the doc folder.\n\nBitcoin Core is released under the terms of the MIT license. See COPYING for more information or see https://opensource.org/license/MIT.\n\nThe master branch is regularly built (see doc/build-.md for instructions) and tested, but it is not guaranteed to be completely stable. Tags are created regularly from release branches to indicate new official, stable release versions of Bitcoin Core.",
+   "readme_chars": 3488,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 4,
+   "is_new": false
+  },
+  {
+   "rank": 3,
+   "full_name": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "description": "",
+   "language": "Python",
+   "stars": 21522,
+   "forks": 3164,
+   "stars_today": 427,
+   "topics": [],
+   "readme_excerpt": "A Desktop App for everyday work. A Harness SDK to power your AI ideas.\n\nopenworker.com · Desktop App · Harness SDK · Issues\n\nUse the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker Harness SDK.\n\nBring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval.\n\n> This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README.\n\n# Use the OpenWorker Desktop App\n\nAn AI coworker for your everyday work. Go from a request to a prepared brief, an organized folder, or a reviewed pull request.\n\nIt runs on your machine. Bring your own model key or run locally with Ollama, and choose which integrations it can access. Commands can run inside an NVIDIA OpenShell sandbox. See Governed by design for its approval and safety controls.",
+   "readme_chars": 12345,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "레포 설명 없음",
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "rank": 4,
+   "full_name": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "language": "Python",
+   "stars": 24813,
+   "forks": 2445,
+   "stars_today": 306,
+   "topics": [
+    "apple-silicon",
+    "inference-server",
+    "llm",
+    "macos",
+    "mlx",
+    "openai-api"
+   ],
+   "readme_excerpt": "LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu bar.\n\n> Every LLM server I tried made me choose between convenience and control. I wanted to pin everyday models in memory, auto-swap heavier ones on demand, set context limits - and manage it all from a menu bar. > oMLX persists KV cache across a hot in-memory tier and cold SSD tier - even when context changes mid-conversation, all past context stays cached and reusable across requests, making local LLMs practical for real coding work with tools like Claude Code. That's why I built it.\n\n# Install\n\n# macOS App\n\nDownload the .dmg from Releases, drag to Applications, done. The app includes in-app auto-update, so future upgrades are just one click. The macOS app also installs a lightweight ~/.omlx/bin/omlx CLI shim so terminal commands and Apple Shortcuts can control the app-managed server.",
+   "readme_chars": 26569,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 5,
+   "full_name": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "description": "Local inference engine optimized for NVIDIA Blackwell",
+   "language": "C++",
+   "stars": 3537,
+   "forks": 649,
+   "stars_today": 304,
+   "topics": [],
+   "readme_excerpt": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the DGX Spark (GB10, Arm64), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com.\n\nHelp wanted: spare Blackwell compute for testing? See Contributing.\n\nQuestions, help or just hanging out: join the Discord.\n\n# Requirements\n\n• Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms).\n\n• Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64).",
+   "readme_chars": 8521,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 6,
+   "full_name": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "language": "TypeScript",
+   "stars": 32678,
+   "forks": 2819,
+   "stars_today": 702,
+   "topics": [
+    "acme",
+    "agents",
+    "ai-agents",
+    "certificate-management",
+    "devsecops",
+    "environment-variables",
+    "kubernetes",
+    "open-source",
+    "pam",
+    "pki",
+    "postgres",
+    "private-ca",
+    "privileged-access-management",
+    "secret-management",
+    "secret-manager",
+    "secrets",
+    "secrets-management",
+    "security",
+    "security-tools",
+    "vault"
+   ],
+   "readme_excerpt": "The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform.\n\n# Introduction\n\nInfisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access.\n\nWe're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up.\n\n# Features\n\n# Secrets Management\n\nCentralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in.\n\n• Dashboard: Manage secrets across projects and environments (e.g. development, production, etc.) through a user-friendly interface.\n\n• Secret Syncs: Sync secrets to platforms like GitHub, Vercel, AWS, and use tools like Terraform, Ansible, and more.",
+   "readme_chars": 18679,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 4,
+   "is_new": false
+  },
+  {
+   "rank": 7,
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "description": "Chrome DevTools for coding agents",
+   "language": "TypeScript",
+   "stars": 61427,
+   "forks": 5114,
+   "stars_today": 405,
+   "topics": [
+    "browser",
+    "chrome",
+    "chrome-devtools",
+    "debugging",
+    "devtools",
+    "mcp",
+    "mcp-server",
+    "puppeteer"
+   ],
+   "readme_excerpt": "# Chrome DevTools for agents\n\nChrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.\n\nTool reference | CLI | Skills | Changelog | Contributing | Troubleshooting | Design Principles\n\n# Key features\n\n• Get performance insights: Uses [Chrome\n\ntraces and extract actionable performance insights.\n\n• Advanced browser debugging: Analyze network requests, take screenshots and\n\ncheck browser console messages (with source-mapped stack traces). puppeteer to automate actions in Chrome and automatically wait for action results.",
+   "readme_chars": 9704,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 4,
+   "is_new": false
+  },
+  {
+   "rank": 8,
+   "full_name": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "language": "Python",
+   "stars": 7521,
+   "forks": 670,
+   "stars_today": 2723,
+   "topics": [],
+   "readme_excerpt": "# icm-architect\n\nAn agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.\n\n• Paper: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief & McDermott)",
+   "readme_chars": 3994,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 9,
+   "full_name": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "language": "Python",
+   "stars": 81753,
+   "forks": 7753,
+   "stars_today": 476,
+   "topics": [
+    "agent",
+    "ai",
+    "chatgpt",
+    "deepseek",
+    "fine-tuning",
+    "gemma",
+    "image-generation",
+    "llama",
+    "llm",
+    "llms",
+    "openai",
+    "python",
+    "qwen",
+    "reinforcement-learning",
+    "self-hosted",
+    "stable-diffusion",
+    "text-to-speech",
+    "tts",
+    "ui",
+    "unsloth"
+   ],
+   "readme_excerpt": "Unsloth is the first desktop app to run and train models.\n\n# ⚡ Get started\n\nDownload the native Unsloth Desktop app for your operating system: Windows (x64 and ARM64) Linux / Ubuntu (deb) Linux / Ubuntu (ARM64) (deb)\n\nDownload from Unsloth or GitHub Releases.\n\nOr if you prefer to install manually:\n\n# macOS, Linux, WSL:\n\n# Windows:\n\n# Docker:\n\nThe Unsloth Docker image unsloth/unsloth is available on Docker. Read guide.\n\n# Homebrew:\n\n# Winget (Windows):\n\nIf endpoint protection blocks irm ... | iex on a managed PC, use winget.\n\n# Community:\n\n# ⭐ Features\n\nUnsloth works on Windows, Linux, WSL and macOS. We support Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs and the Vulkan backend.\n\n# Run & Build with AI\n\n• Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: Qwen4, Qwen3.8, GLM-5.3-Flash, Kimi K3, Qwen-Image-2.1, MiniMax-H3, DeepSeek-V4, Gemma 4.",
+   "readme_chars": 21877,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 10,
+   "full_name": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "description": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "stars": 19541,
+   "forks": 1462,
+   "stars_today": 1056,
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+   ],
+   "readme_excerpt": "alt=\"OpenUI - The Open Standard for Generative UI\"\n\n# OpenUI - The Open Standard for Generative UI\n\nOpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON.\n\nDocs · Playground · Discord · Contributing\n\n> Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers.\n\n# What is OpenUI\n\nAt the center of OpenUI is OpenUI Lang: a compact, streaming-first language for model-generated UI. Instead of treating model output as only text, OpenUI lets you define components, generate prompt instructions from that component library, and render structured UI as the model streams.",
+   "readme_chars": 15428,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 4,
+   "is_new": false
+  },
+  {
+   "rank": 11,
+   "full_name": "ArnasDon/wacrm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "language": "TypeScript",
+   "stars": 3644,
+   "forks": 7495,
+   "stars_today": 357,
+   "topics": [
+    "crm",
+    "crm-template",
+    "mcp-server",
+    "nextjs",
+    "no-code",
+    "open-source-crm",
+    "sales-pipeline",
+    "self-hosted",
+    "shared-inbox",
+    "supabase",
+    "team-inbox",
+    "typescript",
+    "whatsapp",
+    "whatsapp-business-api",
+    "whatsapp-cloud-api",
+    "whatsapp-crm"
+   ],
+   "readme_excerpt": "# wacrm — open-source WhatsApp CRM\n\n> Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, > contacts, sales pipelines, broadcasts, and no-code automations on the > official WhatsApp Business API. Fork it, brand it, host it.\n\nWebsite and docs: wacrm.tech · Compare with Kommo, Trengo, Chatwoot and others ·\n\nThis repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at\n\n> Not to be confused with the WACRM Chrome extension, the WACRM > Shopify app or wacrm.net. Those are separate products with a similar > name; this project is the open-source one at wacrm.tech.\n\n# How wacrm compares\n\nDetailed, sourced head-to-heads, including where each competitor is the better pick: wacrm vs Kommo · best open-source WhatsApp CRMs\n\n# What you get out of the box\n\n• Shared inbox on the official WhatsApp Business API — multiple\n\nagents working one number, per-conversation assignment, status, and",
+   "readme_chars": 9533,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 12,
+   "full_name": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars": 7952,
+   "forks": 1594,
+   "stars_today": 73,
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai",
+    "hacking",
+    "langchain",
+    "langgraph",
+    "llm",
+    "pentest",
+    "pentesting"
+   ],
+   "readme_excerpt": "Decepticon — Autonomous Red Team Agent\n\n> Project status: Decepticon is being fully ported to Rust. A desktop app > for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI > remains available for local use with Docker Compose.\n\n\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"\n\n# Install\n\nThese commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI.\n\nPrerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali).\n\nmacOS / Linux / WSL2\n\nThe default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI. Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand.\n\n→ Quick start · Full setup walkthrough",
+   "readme_chars": 13875,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  }
+ ]
+}
