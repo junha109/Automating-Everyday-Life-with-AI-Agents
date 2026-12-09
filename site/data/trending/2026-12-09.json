@@ -1,0 +1,833 @@
+{
+ "date": "2026-12-09",
+ "tab": "trending",
+ "status": "ok",
+ "model": "claude-haiku-4-5",
+ "prompt_version": "v2",
+ "temperature": 0.0,
+ "category_counts": {
+  "LLM·에이전트": 0,
+  "AI/ML (그 외)": 0,
+  "Web·Frontend": 0,
+  "DevTools·CLI": 0,
+  "Infra·Cloud·DevOps": 0,
+  "Data·DB": 0,
+  "Security": 0,
+  "Mobile·Desktop 앱": 0,
+  "학습자료": 0,
+  "기타": 21
+ },
+ "repos": [
+  {
+   "rank": 1,
+   "full_name": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "description": "Chrome DevTools for coding agents",
+   "language": "TypeScript",
+   "stars": 62444,
+   "forks": 5269,
+   "stars_today": 398,
+   "topics": [
+    "browser",
+    "chrome",
+    "chrome-devtools",
+    "debugging",
+    "devtools",
+    "mcp",
+    "mcp-server",
+    "puppeteer"
+   ],
+   "readme_excerpt": "# Chrome DevTools for agents\n\nChrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.\n\nTool reference | CLI | Skills | Changelog | Contributing | Troubleshooting | Design Principles\n\n# Key features\n\n• Get performance insights: Uses [Chrome\n\ntraces and extract actionable performance insights.\n\n• Advanced browser debugging: Analyze network requests, take screenshots and\n\ncheck browser console messages (with source-mapped stack traces). puppeteer to automate actions in Chrome and automatically wait for action results.",
+   "readme_chars": 9836,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 6,
+   "is_new": false
+  },
+  {
+   "rank": 2,
+   "full_name": "helm/helm",
+   "url": "https://github.com/helm/helm",
+   "description": "The Kubernetes Package Manager",
+   "language": "Go",
+   "stars": 30793,
+   "forks": 7994,
+   "stars_today": 23,
+   "topics": [
+    "chart",
+    "charts",
+    "cncf",
+    "helm",
+    "kubernetes"
+   ],
+   "readme_excerpt": "# Helm\n\nHelm is a tool for managing Charts. Charts are packages of pre-configured Kubernetes resources.\n\n• Find and use popular software packaged as Helm Charts to run in Kubernetes\n\n• Share your own applications as Helm Charts\n\n• Create reproducible builds of your Kubernetes applications\n\n• Intelligently manage your Kubernetes manifest files\n\n• Manage releases of Helm packages\n\n# Helm in a Handbasket\n\nHelm is a tool that streamlines installing and managing Kubernetes applications. Think of it like apt/yum/homebrew for Kubernetes.\n\n• Helm renders your templates and communicates with the Kubernetes API\n\n• Helm runs on your laptop, CI/CD, or wherever you want it to run.\n\n• Charts are Helm packages that contain at least two things:\n\n• A description of the package (Chart.yaml)\n\n• One or more templates, which contain Kubernetes manifest files\n\n• Charts can be stored on disk, or fetched from remote chart repositories\n\n(like Debian or RedHat packages)",
+   "readme_chars": 3931,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 3,
+   "full_name": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "language": "Python",
+   "stars": 10262,
+   "forks": 983,
+   "stars_today": 1709,
+   "topics": [],
+   "readme_excerpt": "# icm-architect\n\nAn agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.\n\n• Paper: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief & McDermott)",
+   "readme_chars": 3994,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 4,
+   "full_name": "ruvnet/ruflo",
+   "url": "https://github.com/ruvnet/ruflo",
+   "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+   "language": "TypeScript",
+   "stars": 83548,
+   "forks": 9871,
+   "stars_today": 129,
+   "topics": [
+    "agent-memory",
+    "agent-orchestration",
+    "agentic-ai",
+    "agentic-workflow",
+    "ai-agents",
+    "autonomous-agents",
+    "claude",
+    "claude-code",
+    "codex",
+    "hnsw",
+    "mcp",
+    "mcp-server",
+    "multi-agent",
+    "multi-agent-systems",
+    "plugins",
+    "rvf",
+    "swarm",
+    "swarm-intelligence",
+    "typescript",
+    "vector-search"
+   ],
+   "readme_excerpt": "An agent meta-harness for Claude Code and Codex.\n\n# ruOS Desktop\n\nGet ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp\n\n# Run your first task\n\nRun this in your project folder:\n\nThen open Claude Code in the same folder and give it a real task, for example:\n\ninit adds ruflo's agents, hooks, memory and MCP server to the project, and Claude Code picks them up on its next start. Codex and other MCP clients work too: point them at npx -y ruflo@latest mcp start.\n\nCheck the result. Ask the agent to name the module it chose, show the test it added, and report the test command and result. Review the diff in your project.\n\nFirst task walkthrough · Inspect a run in Mission Control · Other ways to install\n\nOther ways to install\n\nThere are two different install paths with very different surface areas. Pick based on what you need (#1744):",
+   "readme_chars": 29314,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 5,
+   "full_name": "prettier/prettier",
+   "url": "https://github.com/prettier/prettier",
+   "description": "Prettier is an opinionated code formatter.",
+   "language": "JavaScript",
+   "stars": 52773,
+   "forks": 5122,
+   "stars_today": 19,
+   "topics": [
+    "angular",
+    "ast",
+    "css",
+    "flow",
+    "formatter",
+    "graphql",
+    "html",
+    "javascript",
+    "json",
+    "jsx",
+    "less",
+    "markdown",
+    "prettier",
+    "printer",
+    "scss",
+    "typescript",
+    "vue",
+    "yaml"
+   ],
+   "readme_excerpt": "# Intro\n\nPrettier is an opinionated code formatter. It enforces a consistent style by parsing your code and re-printing it with its own rules that take the maximum line length into account, wrapping code when necessary.\n\n# Input\n\n# Output\n\nPrettier can be run in your editor on-save, in a pre-commit hook, or in CI environments to ensure your codebase has a consistent style without devs ever having to post a nit-picky comment on a code review ever again!\n\n# Badge\n\nShow the world you're using _Prettier_ →",
+   "readme_chars": 1706,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 6,
+   "full_name": "fluxcd/flux2",
+   "url": "https://github.com/fluxcd/flux2",
+   "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+   "language": "Go",
+   "stars": 8765,
+   "forks": 868,
+   "stars_today": 13,
+   "topics": [
+    "continuous-delivery",
+    "gitops",
+    "gitops-toolkit",
+    "helm",
+    "kubernetes",
+    "kustomize"
+   ],
+   "readme_excerpt": "# Flux version 2\n\nFlux is a tool for keeping Kubernetes clusters in sync with sources of configuration (like Git repositories and OCI artifacts), and automating updates to configuration when there is new code to deploy.\n\nFlux version 2 (\"v2\") is built from the ground up to use Kubernetes' API extension system, and to integrate with Prometheus and other core components of the Kubernetes ecosystem. In version 2, Flux supports multi-tenancy and support for syncing an arbitrary number of Git repositories, among other long-requested features.\n\nFlux v2 is constructed with the GitOps Toolkit, a set of composable APIs and specialized tools for building Continuous Delivery on top of Kubernetes.\n\nFlux is a Cloud Native Computing Foundation (CNCF) graduated project, used in production by various organisations and cloud providers.\n\n# Quickstart and documentation\n\nTo get started check out this guide on how to bootstrap Flux on Kubernetes and deploy a sample application in a GitOps manner.",
+   "readme_chars": 5642,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 7,
+   "full_name": "rohitg00/ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "language": "Python",
+   "stars": 82618,
+   "forks": 14914,
+   "stars_today": 219,
+   "topics": [
+    "agents",
+    "ai",
+    "ai-agents",
+    "ai-engineering",
+    "computer-vision",
+    "course",
+    "deep-learning",
+    "dsh",
+    "from-scratch",
+    "generative-ai",
+    "llm",
+    "machine-learning",
+    "mcp",
+    "python",
+    "rea",
+    "reinforcement-learning",
+    "rust",
+    "transformers",
+    "tutorial",
+    "typescript"
+   ],
+   "readme_excerpt": "Implement model internals, retrieval pipelines, and agent runtimes. Test them, inspect failures, and keep the code and evaluation results.\n\nStart learning · Choose a path · Try a lab · Build a project · Browse the curriculum\n\nFree, open source, MIT. Learn on the website, with a coding agent, or by running local code.\n\n> 542 lessons. 20 phases. Python, TypeScript, Rust, Julia, Go.\n\nTurn your coding agent into a tutor with one command:\n\nRead in your language\n\n🇧🇷 Português (Brasil) · 🇻🇳 Tiếng Việt · 🇮🇩 Bahasa Indonesia ·\n\n# Sponsors\n\nYour support keeps every lesson free and open source. See all supporters · Become a sponsor\n\n# Why build it from scratch\n\nA framework call hides the part that breaks. When a loss turns into NaN or an agent repeats the same tool call, the person who wrote the small version knows where to look. Most lessons have you write that small version first and run it, then show where production tools do the same work.",
+   "readme_chars": 113011,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 8,
+   "full_name": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "description": "The Open Standard for Generative UI",
+   "language": "TypeScript",
+   "stars": 21798,
+   "forks": 1705,
+   "stars_today": 1187,
+   "topics": [
+    "ag-ui",
+    "agent",
+    "agents",
+    "ai",
+    "generative-ui",
+    "javascript",
+    "langchain",
+    "llm",
+    "mastra",
+    "react"
+   ],
+   "readme_excerpt": "alt=\"OpenUI - The Open Standard for Generative UI\"\n\n# OpenUI - The Open Standard for Generative UI\n\nOpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON.\n\nDocs · Playground · Discord · Contributing\n\n> Important: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers.",
+   "readme_chars": 18466,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 6,
+   "is_new": false
+  },
+  {
+   "rank": 9,
+   "full_name": "elastic/elasticsearch",
+   "url": "https://github.com/elastic/elasticsearch",
+   "description": "Free and Open Source, Distributed, RESTful Search Engine",
+   "language": "Java",
+   "stars": 79165,
+   "forks": 26181,
+   "stars_today": 18,
+   "topics": [
+    "elasticsearch",
+    "java",
+    "search-engine"
+   ],
+   "readme_excerpt": "Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more.\n\nUse cases enabled by Elasticsearch include:\n\n• https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[Retrieval Augmented Generation (RAG)]\n\n• Application performance monitoring (APM)\n\nTo learn more about Elasticsearch's features and capabilities, see our\n\nTo access information on https://www.elastic.co/search-labs/blog/categories/ml-research[machine learning innovations] and the latest https://www.elastic.co/search-labs/blog/categories/lucene[Lucene contributions from Elastic], more information can be found in https://www.elastic.co/search-labs[Search Labs].",
+   "readme_chars": 10266,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 10,
+   "full_name": "nodejs/node",
+   "url": "https://github.com/nodejs/node",
+   "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+   "language": "JavaScript",
+   "stars": 123787,
+   "forks": 38000,
+   "stars_today": 45,
+   "topics": [
+    "javascript",
+    "js",
+    "linux",
+    "macos",
+    "mit",
+    "node",
+    "nodejs",
+    "runtime",
+    "windows"
+   ],
+   "readme_excerpt": "# Node.js\n\nNode.js is an open-source, cross-platform JavaScript runtime environment.\n\nFor information on using Node.js, see the Node.js website.\n\nThe Node.js project uses an open governance model. The OpenJS Foundation provides support for the project.\n\nContributors are expected to act in a collaborative manner to move the project forward. We encourage the constructive exchange of contrary opinions and compromise. The TSC reserves the right to limit or block contributors who repeatedly act in ways that discourage, exhaust, or otherwise negatively affect other participants.\n\nThis project has a Code of Conduct.\n\n# Table of contents\n\n• LTS, Current and Alpha releases\n\n• Current project team members\n\n• TSC (Technical Steering Committee)\n\n# Support\n\nLooking for help? Check out the instructions for getting support.\n\n# Release types\n\nNode.js follows semantic versioning.\n\n• Alpha: Under active development where semver-major changes are allowed.",
+   "readme_chars": 34475,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "rank": 11,
+   "full_name": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "language": "Rust",
+   "stars": 13726,
+   "forks": 1157,
+   "stars_today": 1409,
+   "topics": [],
+   "readme_excerpt": "Run powerful open models on the hardware you already own\n\nMagnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more).\n\n⭐ Help us reach more developers and grow the Magnitude community. Star this repo!\n\n# Get started\n\n• macOS: Apple silicon · Intel\n\n• Linux x64: .deb · .rpm · .pkg.tar.zst\n\n• Linux ARM64: .deb · .rpm\n\nSetting up a server? Install the CLI only:\n\nFor more info, see CLI only. For Docker container installs, see Docker.\n\n# Why Magnitude?\n\n• Use your whole machine: streams experts from RAM and SSD, not just your GPU\n\n• Tuned to your chip: compiles and optimizes kernels per model on your exact hardware\n\n• Works out of the box: configures itself for your machine, no flags or manual tuning",
+   "readme_chars": 4783,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 12,
+   "full_name": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars": 9380,
+   "forks": 1848,
+   "stars_today": 714,
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai",
+    "hacking",
+    "langchain",
+    "langgraph",
+    "llm",
+    "pentest",
+    "pentesting"
+   ],
+   "readme_excerpt": "Decepticon — Autonomous Red Team Agent\n\n> Project status: We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS.\n\n\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"\n\n# Coming soon: Self-hosted web workspace\n\nThe desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image.\n\nThe web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser.\n\nTry the interactive preview\n\n# WEB DEMO\n\n# Install\n\nThese commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI.\n\nPrerequisites: Docker and Docker Compose v2. Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali).",
+   "readme_chars": 14274,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 13,
+   "full_name": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "language": "Python",
+   "stars": 82635,
+   "forks": 7952,
+   "stars_today": 465,
+   "topics": [
+    "agent",
+    "ai",
+    "chatgpt",
+    "deepseek",
+    "fine-tuning",
+    "gemma",
+    "image-generation",
+    "llama",
+    "llm",
+    "llms",
+    "openai",
+    "python",
+    "qwen",
+    "reinforcement-learning",
+    "self-hosted",
+    "stable-diffusion",
+    "text-to-speech",
+    "tts",
+    "ui",
+    "unsloth"
+   ],
+   "readme_excerpt": "Unsloth is the first desktop app to run and train models.\n\n# ⚡ Get started\n\nDownload the native Unsloth Desktop app for your operating system: Windows (x64 and ARM64) Linux / Ubuntu (deb) Linux / Ubuntu (ARM64) (deb)\n\nDownload from Unsloth or GitHub Releases.\n\nOr if you prefer to install manually:\n\n# macOS, Linux, WSL:\n\n# Windows:\n\n# Docker:\n\nThe Unsloth Docker image unsloth/unsloth is available on Docker. Read guide.\n\n# Homebrew:\n\n# Winget (Windows):\n\nIf endpoint protection blocks irm ... | iex on a managed PC, use winget.\n\n# Community:\n\n# ⭐ Features\n\nUnsloth works on Windows, Linux, WSL and macOS. We support Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs and the Vulkan backend.\n\n# Run & Build with AI\n\n• Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: Qwen4, Qwen3.8, GLM-5.3-Flash, Kimi K3, Qwen-Image-2.1, MiniMax-H3, DeepSeek-V4, Gemma 4.",
+   "readme_chars": 22209,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 4,
+   "is_new": false
+  },
+  {
+   "rank": 14,
+   "full_name": "rancher/rancher",
+   "url": "https://github.com/rancher/rancher",
+   "description": "Complete container management platform",
+   "language": "Go",
+   "stars": 26272,
+   "forks": 3277,
+   "stars_today": 14,
+   "topics": [
+    "cattle",
+    "containers",
+    "docker",
+    "kubernetes",
+    "orchestration",
+    "rancher"
+   ],
+   "readme_excerpt": "# Rancher\n\nRancher is an open source container management platform built for organizations that deploy containers in production. Rancher makes it easy to run Kubernetes everywhere, meet IT requirements, and empower DevOps teams.\n\n# Stable Release\n\n• v2.16.0 - rancher/rancher:v2.16.0 / rancher/rancher:stable - Read the full release notes.\n\nTo get automated notifications of our latest release, you can watch the announcements category in our forums, or subscribe to the RSS feed https://forums.suse.com/c/announcements/12.rss.\n\n# Quick Start\n\nsudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher\n\nOpen your browser to https://localhost\n\n# Installation\n\nSee Installing/Upgrading Rancher for all installation options.",
+   "readme_chars": 3511,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 15,
+   "full_name": "goharbor/harbor",
+   "url": "https://github.com/goharbor/harbor",
+   "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+   "language": "Go",
+   "stars": 30123,
+   "forks": 5509,
+   "stars_today": 24,
+   "topics": [
+    "cloud-native",
+    "cncf",
+    "cncf-project",
+    "container",
+    "container-management",
+    "container-registry",
+    "containers",
+    "docker",
+    "hacktoberfest",
+    "helm",
+    "kubernetes",
+    "registry"
+   ],
+   "readme_excerpt": "# Harbor\n\nNote: The main branch may be in an unstable or even broken state during development. Please use releases instead of the main branch in order to get a stable set of binaries.\n\nHarbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as security, identity and management. Having a registry closer to the build and run environment can improve the image transfer efficiency. Harbor supports replication of images between registries, and also offers advanced security features such as user management, access control and activity auditing.\n\nHarbor is hosted by the Cloud Native Computing Foundation (CNCF). If you are an organization that wants to help shape the evolution of cloud native technologies, consider joining the CNCF. For details about who is involved and how Harbor plays a role, read the CNCF",
+   "readme_chars": 9317,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 16,
+   "full_name": "zeux/meshoptimizer",
+   "url": "https://github.com/zeux/meshoptimizer",
+   "description": "Mesh optimization library that makes meshes smaller and faster to render",
+   "language": "C++",
+   "stars": 9375,
+   "forks": 828,
+   "stars_today": 27,
+   "topics": [
+    "compression",
+    "gltf",
+    "gpu",
+    "mesh-processing",
+    "optimization",
+    "simplification"
+   ],
+   "readme_excerpt": "# 🐇 meshoptimizer\n\n# Purpose\n\nWhen a GPU renders triangle meshes, various stages of the GPU pipeline have to process vertex and index data. The efficiency of these stages depends on the data you feed to them; this library provides algorithms to help optimize meshes for these stages, as well as algorithms to reduce the mesh complexity and storage overhead.\n\nThe library provides a C and C++ interface for all algorithms; you can use it from C/C++ or from other languages via FFI (such as P/Invoke). If you want to use this library from Rust, you should use meshopt crate. JavaScript interface for some algorithms is available through meshoptimizer.js.\n\nTwo companion projects are developed and distributed alongside the library: gltfpack, a command-line tool that automatically optimizes glTF files, and clusterlod.h, a single-header C/C++ library for continuous level of detail using clustered simplification.",
+   "readme_chars": 73569,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 17,
+   "full_name": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "description": "Local inference engine optimized for NVIDIA Blackwell",
+   "language": "C++",
+   "stars": 4766,
+   "forks": 941,
+   "stars_today": 618,
+   "topics": [],
+   "readme_excerpt": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4 and GLM-5.3-Flash. It runs on an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark (Arm64, sm_121), with what does not fit in VRAM (the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basalt.jgulfo.com.\n\nHelp wanted: spare Blackwell compute for testing? See Contributing.\n\nQuestions, help or just hanging out: join the Discord.\n\n# Requirements\n\n• Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms).\n\n• Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64).",
+   "readme_chars": 8995,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 18,
+   "full_name": "prometheus/prometheus",
+   "url": "https://github.com/prometheus/prometheus",
+   "description": "The Prometheus monitoring system and time series database.",
+   "language": "Go",
+   "stars": 68475,
+   "forks": 11158,
+   "stars_today": 43,
+   "topics": [
+    "alerting",
+    "graphing",
+    "hacktoberfest",
+    "metrics",
+    "monitoring",
+    "prometheus",
+    "time-series"
+   ],
+   "readme_excerpt": "Visit prometheus.io for the full documentation,\n\nPrometheus, a Cloud Native Computing Foundation project, is a systems and service monitoring system. It collects metrics from configured targets at given intervals, evaluates rule expressions, displays the results, and can trigger alerts when specified conditions are observed.\n\nThe features that distinguish Prometheus from other metrics and monitoring systems are:\n\n• A multi-dimensional data model (time series defined by metric name and set of key/value dimensions)\n\n• PromQL, a powerful and flexible query language to leverage this dimensionality\n\n• No dependency on distributed storage; single server nodes are autonomous\n\n• An HTTP pull model for time series collection\n\n• Pushing time series is supported via an intermediary gateway for batch jobs\n\n• Targets are discovered via service discovery or static configuration\n\n• Multiple modes of graphing and dashboarding support\n\n• Support for hierarchical and horizontal federation",
+   "readme_chars": 8561,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 19,
+   "full_name": "grafana/loki",
+   "url": "https://github.com/grafana/loki",
+   "description": "Like Prometheus, but for logs.",
+   "language": "Go",
+   "stars": 29591,
+   "forks": 4270,
+   "stars_today": 29,
+   "topics": [
+    "cloudnative",
+    "grafana",
+    "hacktoberfest",
+    "logging",
+    "loki",
+    "prometheus"
+   ],
+   "readme_excerpt": "# Loki: like Prometheus, but for logs.\n\nLoki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus. It is designed to be very cost effective and easy to operate. It does not index the contents of the logs, but rather a set of labels for each log stream.\n\nCompared to other log aggregation systems, Loki:\n\n• does not do full text indexing on logs. By storing compressed, unstructured logs and only indexing metadata, Loki is simpler to operate and cheaper to run.\n\n• indexes and groups log streams using the same labels you’re already using with Prometheus, enabling you to seamlessly switch between metrics and logs using the same labels that you’re already using with Prometheus.\n\n• is an especially good fit for storing Kubernetes Pod logs. Metadata such as Pod labels is automatically scraped and indexed.\n\n• has native support in Grafana (needs Grafana v6.0).\n\nA Loki-based logging stack consists of 3 components:",
+   "readme_chars": 8149,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 20,
+   "full_name": "jackwener/OpenCLI",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+   "language": "JavaScript",
+   "stars": 32935,
+   "forks": 3305,
+   "stars_today": 575,
+   "topics": [
+    "agent-browser",
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "automation",
+    "browser-automation",
+    "browser-use",
+    "chrome-extension",
+    "claude-code",
+    "cli",
+    "cursor",
+    "developer-tools",
+    "mcp",
+    "opencli",
+    "playwright",
+    "web-automation"
+   ],
+   "readme_excerpt": "# OpenCLI\n\n> Convert any website into a CLI & run Browser Use on your logged-in Chrome. > Turn websites and browser sessions into deterministic interfaces for humans and AI agents. > Or run Browser Use against any page — navigate, fill forms, click, extract, automate.\n\nSponsored by NiuProxy — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026.\n\nOpenCLI is a general-purpose browser automation CLI for AI agents and an agent-browser alternative (Apache-2.0, 170+ built-in site adapters). Navigate, inspect, click, fill forms, extract, and screenshot websites through your logged-in Chrome — zero cookie export and zero built-in LLM token overhead. Install: npm install -g @jackwener/opencli · Compare vs browser-use / Playwright MCP / agent-browser · Use Cases · llms.txt · Migration guide.\n\nOpenCLI gives you one surface for three different kinds of automation:",
+   "readme_chars": 22833,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 21,
+   "full_name": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "description": "",
+   "language": "Python",
+   "stars": 22328,
+   "forks": 3299,
+   "stars_today": 247,
+   "topics": [],
+   "readme_excerpt": "A Desktop App for everyday work. A Harness SDK to power your AI ideas.\n\nopenworker.com · Desktop App · Harness SDK · Issues\n\nUse the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker Harness SDK.\n\nBring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval.\n\n> This README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker Harness SDK README.\n\n# Use the OpenWorker Desktop App\n\nAn AI coworker for your everyday work. Go from a request to a prepared brief, an organized folder, or a reviewed pull request.\n\nIt runs on your machine. Bring your own model key or run locally with Ollama, and choose which integrations it can access. Commands can run inside an NVIDIA OpenShell sandbox. See Governed by design for its approval and safety controls.",
+   "readme_chars": 12345,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "레포 설명 없음",
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  }
+ ]
+}
