@@ -3,7 +3,7 @@
  "tab": "interest",
  "status": "ok",
  "compared_with": "2026-12-14",
- "candidates": 865,
+ "candidates": 873,
  "model": "claude-haiku-4-5",
  "prompt_version": "v2",
  "temperature": 0.0,
@@ -21,8 +21,8 @@
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
    "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
    "language": "Python",
-   "stars": 60642,
-   "forks": 5272,
+   "stars": 60701,
+   "forks": 5276,
    "topics": [
     "agent-skills",
     "ai-scientist",
@@ -46,7 +46,7 @@
    "matched_queries": [
     "topic:materials-science"
    ],
-   "stars_delta": 124,
+   "stars_delta": 183,
    "rank": 1,
    "readme_excerpt": "# Scientific Agent Skills\n\n> 🔔 Claude Scientific Skills is now Scientific Agent Skills. Same skills, broader compatibility — now works with any AI agent that supports the open Agent Skills standard, not just Claude.\n\n> New: K-Dense BYOK — A free, open-source AI co-scientist that runs on your desktop, powered by Scientific Agent Skills. Bring your own API keys, pick from 40+ models, and get a full research workspace with web search, file handling, 100+ scientific databases, and access to all 177 skills in this repo. Your data stays on your computer, and you can optionally scale to cloud compute via Modal for heavy workloads. Get started here.",
    "readme_chars": 78749,
@@ -72,8 +72,8 @@
    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
    "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
    "language": "C++",
-   "stars": 7532,
-   "forks": 622,
+   "stars": 7582,
+   "forks": 625,
    "topics": [
     "krispy-tools"
    ],
@@ -81,7 +81,7 @@
    "matched_queries": [
     "battery in:name,description"
    ],
-   "stars_delta": 116,
+   "stars_delta": 166,
    "rank": 2,
    "readme_excerpt": "# BatteryHub\n\nFormerly Wireless Battery. Version 1.1.0 renamed the app; an update keeps your settings, startup choice and battery history.\n\nBattery levels of your wireless mouse, headset, keyboard and controller, right on the Windows taskbar.\n\n> Just want it working? Download BatteryHub-Setup from the latest release. Use the per-user installation for setup without administrator rights; see the installation notes for unsigned-app warnings and the all-users option. > Experienced users can grab the portable zip, use the command-line options, or build it from source with make or build.bat. > Like it? BatteryHub is free and open source. If it saves you a trip into vendor software, you can support it on Ko-fi, PayPal or GitHub Sponsors. It helps me keep my apps free alongside my studies. Not able to donate? A ⭐ star, sharing it, or reporting an unsupported device with a --dump helps just as much.",
    "readme_chars": 120651,
@@ -107,8 +107,8 @@
    "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
    "description": "BatteryHub - Rewritten in Rust",
    "language": "Rust",
-   "stars": 2093,
-   "forks": 177,
+   "stars": 2123,
+   "forks": 178,
    "topics": [
     "battery",
     "dualsense",
@@ -119,15 +119,15 @@
     "taskbar",
     "windows"
    ],
-   "pushed_at": "2026-12-14T18:42:59Z",
+   "pushed_at": "2026-12-15T22:01:51Z",
    "matched_queries": [
     "topic:battery",
     "battery in:name,description"
    ],
-   "stars_delta": 70,
+   "stars_delta": 100,
    "rank": 3,
    "readme_excerpt": "An ultra-lightweight Rust implementation of BatteryHub for Windows. Battery levels of your wireless mouse, headset, keyboard and controller, right on the taskbar, in under 1 MB of RAM and under half a second of CPU time a minute.\n\nQuestions, ideas or help: join the BatteryHub Discord .\n\n> ## BatteryHub is FREE. Never pay for it. > BatteryHub is free and will always stay free. Nobody should ever pay for it. > If you paid someone for BatteryHub, you were scammed: ask them for a refund, and report the seller where you bought it. > Why this notice is here: the team found people selling BatteryHub for money. The owners never sold it and never would. That is also why the program says it is free after a new installation, and in its Help menu. > The only official place to get it is this GitHub page: download the latest release. A tip is always voluntary, never required.",
-   "readme_chars": 189595,
+   "readme_chars": 190477,
    "ai": {
     "category": "기타",
     "summary_ko": "",
@@ -150,8 +150,8 @@
    "url": "https://github.com/exelban/stats",
    "description": "macOS system monitor in your menu bar",
    "language": "Swift",
-   "stars": 44042,
-   "forks": 1700,
+   "stars": 44063,
+   "forks": 1702,
    "topics": [
     "battery",
     "bluetooth",
@@ -168,11 +168,11 @@
     "stats",
     "temperature"
    ],
-   "pushed_at": "2026-12-13T10:55:12Z",
+   "pushed_at": "2026-12-15T18:53:01Z",
    "matched_queries": [
     "topic:battery"
    ],
-   "stars_delta": 35,
+   "stars_delta": 56,
    "rank": 4,
    "readme_excerpt": "# Stats\n\nmacOS system monitor in your menu bar\n\n# Installation\n\n# Manual\n\nYou can download the latest version here. This will download a file called Stats.dmg. Open it and move the app to the application folder.\n\n# Homebrew\n\nTo install it using Homebrew, open the Terminal app and type:\n\n# Headless (SSH)\n\nTo install Stats remotely over SSH and set it up as a remote monitoring agent, run:\n\nThe script installs the app, enables the Remote module and prints a URL with an authorization code - open it on any device and sign in to your System Stats account to authorize the machine. After that Stats starts streaming metrics to your account and is registered to launch automatically at login and restart if it stops. The Mac needs an active user session (a locked screen is fine) to run the app; on a fully headless machine Stats will start at the next login.\n\n# Uninstall\n\nRun the uninstall script bundled with the app (requires administrator privileges to remove the SMC helper):",
    "readme_chars": 11172,
@@ -198,7 +198,7 @@
    "url": "https://github.com/msucimaker3112/energy-cockpit",
    "description": "Home-Assistant-Karten (HACS, deutsch): Energiefluss mit mehreren Speichern und zweiter PV-Anlage, Geräte & Verbrauch, Statistik und Raum-Abrechnung. Einrichtungsassistent, Farbschemen, Kurzansicht fürs Handy.",
    "language": "JavaScript",
-   "stars": 288,
+   "stars": 297,
    "forks": 18,
    "topics": [
     "battery",
@@ -212,67 +212,14 @@
     "photovoltaics",
     "solar"
    ],
-   "pushed_at": "2026-12-15T13:34:13Z",
+   "pushed_at": "2026-12-16T09:35:14Z",
    "matched_queries": [
     "topic:battery"
    ],
-   "stars_delta": 32,
+   "stars_delta": 41,
    "rank": 5,
    "readme_excerpt": "Deine Energie auf einen Blick, auch in 3D. Energiefluss, Geräte, Statistik und Raum-Abrechnung für Home Assistant. Komplett deutsch und kostenlos. Ein Assistent richtet alles ein, du brauchst kein YAML. Neu: Gas und Wasser. Eigene Kacheln für Therme und Wasserzähler, mit Linie zum Haus. Neu: Die Karte erklärt sich selbst. Ein „?“ sagt dir, warum gerade Strom aus dem Netz kommt. Neu: Auch für ioBroker. Als Community-Projekt von Andreas ( Landixus ), mehr dazu unten .\n\nAlle Bilder zeigen Beispieldaten.\n\n# Im Video\n\n▶ Energy-Cockpit: SO wünsche ich mir das Home Assistant Energie-Dashboard! Smart-Live stellt das Energy-Cockpit vor. Mehr Videos auf dem Kanal Smart-Live .\n\n🇬🇧 English version below · 🇺🇦 Українською нижче · The cards also speak English, Dutch and Ukrainian, set automatically from your Home Assistant language.\n\nGefällt dir die Karte? Ein ⭐ oben rechts hilft mehr, als du denkst. Warum mir das wichtig ist",
    "readme_chars": 39438,
-   "ai": {
-    "category": "기타",
-    "summary_ko": "",
-    "description_ko": "",
-    "confidence": "low",
-    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
-    "relevant": false,
-    "relevance_reason": "AI 처리 실패",
-    "category_reason": "",
-    "llm_issues": []
-   },
-   "warnings": [
-    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
-   ],
-   "streak": 1,
-   "is_new": false
-  },
-  {
-   "full_name": "lingyired/status-trio",
-   "url": "https://github.com/lingyired/status-trio",
-   "description": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
-   "language": "Swift",
-   "stars": 2419,
-   "forks": 129,
-   "topics": [
-    "appkit",
-    "battery",
-    "dock",
-    "duobar",
-    "iphone-duo",
-    "macos",
-    "macos-app",
-    "menu-bar",
-    "menubar",
-    "menubar-app",
-    "status-bar",
-    "statusbar",
-    "swift",
-    "swiftui",
-    "three-in-one",
-    "utility",
-    "volume",
-    "wifi"
-   ],
-   "pushed_at": "2026-12-15T16:02:12Z",
-   "matched_queries": [
-    "topic:battery",
-    "battery in:name,description"
-   ],
-   "stars_delta": 27,
-   "rank": 6,
-   "readme_excerpt": "Three system signals. One native macOS status icon — in your menu bar or the Dock.\n\nWant to see it in action first? Open statustrio.lingai.net to simulate every icon state in your browser.\n\nStatus Trio is a native macOS status app that combines Wi-Fi, battery, and volume into one compact, configurable icon, shown in the menu bar, in the Dock, or in both. Its popover goes deeper than the icon: a Wi-Fi panel for nearby networks and link details, a Bluetooth panel for paired devices, a Battery Details page, and the audio devices that are playing. It is inspired by the iPhone Duo's combined status bar icon for Wi-Fi, Battery, and Cellular Data, adapted for Mac with Volume instead of Cellular Data.\n\n> Status Trio is an independent project and is not affiliated with Apple.\n\n# Highlights\n\n• One icon, three signals — battery, Wi-Fi, and volume share one icon in the menu bar, the Dock, or both, and a Bluetooth device that is playing can take the middle spot with its own symbol.",
-   "readme_chars": 13730,
    "ai": {
     "category": "기타",
     "summary_ko": "",
@@ -295,7 +242,7 @@
    "url": "https://github.com/langchain-ai/deepagents",
    "description": "The batteries-included agent harness.",
    "language": "Python",
-   "stars": 32016,
+   "stars": 32034,
    "forks": 4556,
    "topics": [
     "ai",
@@ -307,12 +254,12 @@
     "python",
     "typescript"
    ],
-   "pushed_at": "2026-12-15T10:40:22Z",
+   "pushed_at": "2026-12-16T09:56:35Z",
    "matched_queries": [
     "battery in:name,description"
    ],
-   "stars_delta": 21,
-   "rank": 7,
+   "stars_delta": 39,
+   "rank": 6,
    "readme_excerpt": "The batteries-included agent harness.\n\nDeep Agents is an open source agent harness — an opinionated agent that runs out of the box. Extend, override, or replace any piece.\n\n• Opinionated — defaults tuned for long-horizon, multi-step work\n\n• Extensible — override or replace any piece without forking\n\n• Model-agnostic — works with any LLM that supports tool calling: frontier, open-weight, or local\n\n• Production-ready — built on LangGraph (streaming, persistence, checkpointing) with first-class tracing, evaluation, and deployment via LangSmith\n\n• Sub-agents — delegate tasks to agents with isolated context windows\n\n• Filesystem — read, write, edit, or search over pluggable local, sandboxed, or remote backends\n\n• Context management — summarize long threads and offload tool outputs to disk\n\n• Shell access — run commands in your sandbox of choice\n\n• Persistent memory — pluggable state and store backends for cross-session recall",
    "readme_chars": 6219,
    "ai": {
@@ -333,21 +280,83 @@
    "is_new": false
   },
   {
-   "full_name": "Akkudoktor-EOS/EOS",
-   "url": "https://github.com/Akkudoktor-EOS/EOS",
-   "description": "This repository features an Energy Optimization System (EOS) that optimizes energy distribution, usage for batteries, heat pumps& household devices. It includes predictive models for electricity prices (planned), load forecasting& dynamic optimization to maximize energy efficiency & minimize costs. Founder Dr. Andreas Schmitz (YouTube @akkudoktor)",
-   "language": "Python",
-   "stars": 1969,
-   "forks": 171,
-   "topics": [],
-   "pushed_at": "2026-12-14T23:49:55Z",
+   "full_name": "lingyired/status-trio",
+   "url": "https://github.com/lingyired/status-trio",
+   "description": "Status Trio — a native macOS app that combines Wi-Fi, battery, and volume into one compact, configurable status icon for the menu bar, the Dock, or both, inspired by the iPhone Duo combined status bar.",
+   "language": "Swift",
+   "stars": 2426,
+   "forks": 130,
+   "topics": [
+    "appkit",
+    "battery",
+    "dock",
+    "duobar",
+    "iphone-duo",
+    "macos",
+    "macos-app",
+    "menu-bar",
+    "menubar",
+    "menubar-app",
+    "status-bar",
+    "statusbar",
+    "swift",
+    "swiftui",
+    "three-in-one",
+    "utility",
+    "volume",
+    "wifi"
+   ],
+   "pushed_at": "2026-12-16T10:16:01Z",
+   "matched_queries": [
+    "topic:battery",
+    "battery in:name,description"
+   ],
+   "stars_delta": 34,
+   "rank": 7,
+   "readme_excerpt": "Three system signals. One native macOS status icon — in your menu bar or the Dock.\n\nWant to see it in action first? Open statustrio.lingai.net to simulate every icon state in your browser.\n\nStatus Trio is a native macOS status app that combines Wi-Fi, battery, and volume into one compact, configurable icon, shown in the menu bar, in the Dock, or in both. Its popover goes deeper than the icon: a Wi-Fi panel for nearby networks and link details, a Bluetooth panel for paired devices, a Battery Details page, and the audio devices that are playing. It is inspired by the iPhone Duo's combined status bar icon for Wi-Fi, Battery, and Cellular Data, adapted for Mac with Volume instead of Cellular Data.\n\n> Status Trio is an independent project and is not affiliated with Apple.\n\n# Highlights\n\n• One icon, three signals — battery, Wi-Fi, and volume share one icon in the menu bar, the Dock, or both, and a Bluetooth device that is playing can take the middle spot with its own symbol.",
+   "readme_chars": 13730,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "full_name": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+   "url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+   "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
+   "language": "Rust",
+   "stars": 10790,
+   "forks": 492,
+   "topics": [
+    "adb",
+    "android",
+    "bloatware-list",
+    "bloatware-removal",
+    "debloat",
+    "debloater",
+    "debloating",
+    "privacy"
+   ],
+   "pushed_at": "2026-12-07T06:04:53Z",
    "matched_queries": [
     "battery in:name,description"
    ],
-   "stars_delta": 19,
+   "stars_delta": 30,
    "rank": 8,
-   "readme_excerpt": "Build optimized energy management plans for your home automation\n\nEOS uses OHMRAKEL42 for scheduled and on-demand planning of batteries, electric vehicles, household appliances and heat pumps. Existing integrations can continue using the documented GENETIC and GENETIC0 interfaces. Back up your configuration and stored data before upgrading. See how OHMRAKEL42 plans and the\n\nAkkudoktorEOS is a comprehensive solution for simulating and optimizing energy systems based on renewable sources. Optimize your photovoltaic systems, battery storage, load management, and electric vehicles while considering real-time electricity pricing.\n\n# Why use AkkudoktorEOS?\n\nAkkudoktorEOS can be used to build energy management plans that are optimized for your specific setup of PV system, battery, electric vehicle, household load and electricity pricing. It can be integrated into home automation systems such as NodeRED, Home Assistant, EVCC.",
-   "readme_chars": 8014,
+   "readme_excerpt": "# Universal Android Debloater Next Generation\n\n> DISCLAIMER: Use at your own risk. We're not responsible for anything that could happen to your devices.\n\nThis is a detached fork of the UAD project. This aims to improve privacy and efficiency (energy, speed, memory) by removing unnecessary and obscure system apps. This can also improve security by reducing the attack surface. Read the wiki for more details.\n\n# Documentation\n\nEverything about UAD-ng (and related stuff) can be found on the Wiki, such as:\n\n• Features of this app\n\n• Suggested Android app replacements\n\n• How to get the cutting-edge version by building the source-code\n\n• Weird things OEMs do\n\n• Suggested apps for analyzing APKs\n\n# Privacy\n\nUAD-ng does not collect or transmit any user data. The only external connections are GET requests to GitHub for fetching the package list (crates/uad-core/src/uad_lists.rs) and checking for updates (crates/uad-core/src/update.rs).",
+   "readme_chars": 3364,
    "ai": {
     "category": "기타",
     "summary_ko": "",
@@ -370,14 +379,14 @@
    "url": "https://github.com/tokio-rs/topcoat",
    "description": "A batteries-included framework for building web apps",
    "language": "Rust",
-   "stars": 7572,
-   "forks": 320,
+   "stars": 7584,
+   "forks": 321,
    "topics": [],
    "pushed_at": "2026-12-08T14:44:48Z",
    "matched_queries": [
     "battery in:name,description"
    ],
-   "stars_delta": 18,
+   "stars_delta": 30,
    "rank": 9,
    "readme_excerpt": "The full full-stack framework for Rust\n\nTopcoat is a modular, batteries-included Rust framework for building full-stack apps. It prioritizes simplicity and productivity. See Learn Topcoat to get started, or the Roadmap for what's coming next.\n\nEarly-stage and experimental. Expect breaking changes.\n\n# What makes Topcoat different\n\n# Client reactivity without the boilerplate\n\nTopcoat renders all markup on the server: components can be async and query the database directly, eliminating all the traditional boilerplate needed for a separate API layer. Interactivity does not have to cost a round-trip, though. A $(...) expression is ordinary type-checked Rust that Topcoat evaluates on the server for the initial render and also translates to JavaScript, so it re-runs instantly in the browser. No wasm bundle, no client build step:",
    "readme_chars": 11699,
@@ -403,7 +412,7 @@
    "url": "https://github.com/mostlygeek/llama-swap",
    "description": "Reliable model swapping for any local AI server. Chosen by thousands of users.  Batteries included. If we don't have it, you probably don't need it.",
    "language": "Go",
-   "stars": 6502,
+   "stars": 6510,
    "forks": 598,
    "topics": [
     "ai",
@@ -413,11 +422,11 @@
     "localllama",
     "localllm"
    ],
-   "pushed_at": "2026-12-15T15:56:38Z",
+   "pushed_at": "2026-12-16T07:30:15Z",
    "matched_queries": [
     "battery in:name,description"
    ],
-   "stars_delta": 17,
+   "stars_delta": 25,
    "rank": 10,
    "readme_excerpt": "# llama-swap\n\nRun multiple generative AI models on your machine and hot-swap between them on demand. llama-swap works with any OpenAI and Anthropic API compatible server and is used by thousands of people to power their local AI workflows.\n\nBuilt in Go for performance and simplicity, llama-swap has zero dependencies and is incredibly easy to set up. Get started in minutes - just one binary and one configuration file.\n\n> Got questions about configuring llama-swap? Try out the Chat agent on llama-swap.ai. > It runs entirely in your browser and is powered by LFM3-1.7B fine tuned on the docs.\n\n# Features:\n\n• ✅ Easy to deploy and configure: one binary, one configuration file. no external dependencies\n\n• ✅ On-demand model switching for many local AI servers (llama.cpp + forks, vllm, stable-diffusion.cpp, audio.cpp, ComfyUI, etc.)\n\n• future proof, upgrade your inference servers at any time.\n\n• ✅ OpenAI API supported endpoints:\n\n• v1/models - list available models",
    "readme_chars": 17460,
@@ -439,120 +448,21 @@
    "is_new": false
   },
   {
-   "full_name": "Universal-Debloater-Alliance/universal-android-debloater-next-generation",
-   "url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation",
-   "description": "Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.",
-   "language": "Rust",
-   "stars": 10776,
-   "forks": 490,
-   "topics": [
-    "adb",
-    "android",
-    "bloatware-list",
-    "bloatware-removal",
-    "debloat",
-    "debloater",
-    "debloating",
-    "privacy"
-   ],
-   "pushed_at": "2026-12-07T06:04:53Z",
-   "matched_queries": [
-    "battery in:name,description"
-   ],
-   "stars_delta": 16,
-   "rank": 11,
-   "readme_excerpt": "# Universal Android Debloater Next Generation\n\n> DISCLAIMER: Use at your own risk. We're not responsible for anything that could happen to your devices.\n\nThis is a detached fork of the UAD project. This aims to improve privacy and efficiency (energy, speed, memory) by removing unnecessary and obscure system apps. This can also improve security by reducing the attack surface. Read the wiki for more details.\n\n# Documentation\n\nEverything about UAD-ng (and related stuff) can be found on the Wiki, such as:\n\n• Features of this app\n\n• Suggested Android app replacements\n\n• How to get the cutting-edge version by building the source-code\n\n• Weird things OEMs do\n\n• Suggested apps for analyzing APKs\n\n# Privacy\n\nUAD-ng does not collect or transmit any user data. The only external connections are GET requests to GitHub for fetching the package list (crates/uad-core/src/uad_lists.rs) and checking for updates (crates/uad-core/src/update.rs).",
-   "readme_chars": 3364,
-   "ai": {
-    "category": "기타",
-    "summary_ko": "",
-    "description_ko": "",
-    "confidence": "low",
-    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
-    "relevant": false,
-    "relevance_reason": "AI 처리 실패",
-    "category_reason": "",
-    "llm_issues": []
-   },
-   "warnings": [
-    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
-   ],
-   "streak": 1,
-   "is_new": false
-  },
-  {
-   "full_name": "ssinder/bioinformatics-agent-skills",
-   "url": "https://github.com/ssinder/bioinformatics-agent-skills",
-   "description": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant.",
+   "full_name": "Akkudoktor-EOS/EOS",
+   "url": "https://github.com/Akkudoktor-EOS/EOS",
+   "description": "This repository features an Energy Optimization System (EOS) that optimizes energy distribution, usage for batteries, heat pumps& household devices. It includes predictive models for electricity prices (planned), load forecasting& dynamic optimization to maximize energy efficiency & minimize costs. Founder Dr. Andreas Schmitz (YouTube @akkudoktor)",
    "language": "Python",
-   "stars": 124,
-   "forks": 12,
-   "topics": [
-    "agent-skills",
-    "agent-skills-standard",
-    "bioinformatics",
-    "claude-code",
-    "claude-skills",
-    "computational-biology",
-    "literature-mining",
-    "molecular-dynamics",
-    "peptide-design",
-    "protein-structure",
-    "research-tools",
-    "rna-seq",
-    "scientific-visualization",
-    "single-cell"
-   ],
-   "pushed_at": "2026-12-08T09:44:56Z",
-   "matched_queries": [
-    "topic:molecular-dynamics"
-   ],
-   "stars_delta": 13,
-   "rank": 12,
-   "readme_excerpt": "Turn any AI coding assistant into a computational biologist's research partner\n\n📖 Full documentation —— quick start, skill catalogue, methodology references, and troubleshooting\n\n# What is this\n\nA curated collection of Agent Skills for computational biology. Every skill is a standardized SKILL.md package that gives Claude Code, Cursor, Codex, and any other host supporting the open Agent Skills standard domain expertise, reproducible workflows, and validation checks — instead of another generalist that merely knows how to call an API.\n\nCoverage spans transcriptomics, single-cell analysis, protein structure, molecular dynamics, protein docking, inter-chain contact analysis with PyMOL visualization, antimicrobial peptide design, ML peptide generation, literature mining, NCBI BioProject metadata, and publication-grade figures.",
-   "readme_chars": 16488,
-   "ai": {
-    "category": "기타",
-    "summary_ko": "",
-    "description_ko": "",
-    "confidence": "low",
-    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
-    "relevant": false,
-    "relevance_reason": "AI 처리 실패",
-    "category_reason": "",
-    "llm_issues": []
-   },
-   "warnings": [
-    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
-   ],
-   "streak": 1,
-   "is_new": false
-  },
-  {
-   "full_name": "dikeckaan/mu300-linux",
-   "url": "https://github.com/dikeckaan/mu300-linux",
-   "description": "Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings",
-   "language": "C",
-   "stars": 1136,
-   "forks": 182,
-   "topics": [
-    "5g",
-    "embedded-linux",
-    "linux",
-    "linux-kernel",
-    "openwrt",
-    "ubuntu",
-    "unisoc",
-    "zte"
-   ],
-   "pushed_at": "2026-12-15T15:00:04Z",
+   "stars": 1973,
+   "forks": 172,
+   "topics": [],
+   "pushed_at": "2026-12-16T09:18:07Z",
    "matched_queries": [
     "battery in:name,description"
    ],
-   "stars_delta": 12,
-   "rank": 13,
-   "readme_excerpt": "# Linux on the ZTE F50 / MU300, U30 Air and V50\n\nNews and new releases are announced on the Telegram channel: t.me/mu300project. Follow it to hear about updates first. Questions, help and chat with other users: the Telegram group\n\nThe ZTE F50 is a pocket 5G router. This project turns it into a small Linux computer: Ubuntu (24.04 or 26.04 LTS) or OpenWrt (plain, or with a control panel for the modem), with SSH, Wi-Fi, Bluetooth and its 5G modem working. Android stays on the device, and you can go back to it at any time.\n\nThink of it as a Raspberry Pi that already has a 5G modem, a Wi-Fi access point and 32 GB of storage inside.\n\nThe ZTE U30 Air (the same board and chip with a battery) and the ZTE V50 (two SIM slots, NFC, three front lamps) are supported too. The installer recognises which one it is talking to; see Supported devices.",
-   "readme_chars": 111496,
+   "stars_delta": 23,
+   "rank": 11,
+   "readme_excerpt": "EOS plans when your battery charges, your car charges and your heat pump runs: based on your PV forecast, your consumption and the electricity price. EOS does not switch anything itself. Your home automation with Home Assistant or Node-RED does that.\n\n> Deutsch: EOS plant, wann dein Akku lädt, dein E-Auto lädt und deine Wärmepumpe läuft: nach > PV-Prognose, Verbrauch und Strompreis. Neu hier? Starte auf eos.akkudoktor.net. > Nach etwa 30 Minuten siehst du einen Plan für dein Haus, geschaltet wird nichts.\n\n# Where to go\n\nLicense: Apache 2.0, see LICENSE. Changes: CHANGELOG.",
+   "readme_chars": 1504,
    "ai": {
     "category": "기타",
     "summary_ko": "",
@@ -575,8 +485,8 @@
    "url": "https://github.com/battery-hub/battery-hub",
    "description": "Live battery monitor for wireless HID devices (mouse, keyboard, headset, controller) on Windows",
    "language": "JavaScript",
-   "stars": 326,
-   "forks": 26,
+   "stars": 337,
+   "forks": 27,
    "topics": [
     "battery",
     "battery-monitor",
@@ -594,15 +504,15 @@
     "windows",
     "wireless"
    ],
-   "pushed_at": "2026-12-15T11:05:24Z",
+   "pushed_at": "2026-12-15T21:10:53Z",
    "matched_queries": [
     "topic:battery",
     "battery in:name,description"
    ],
-   "stars_delta": 12,
-   "rank": 14,
+   "stars_delta": 23,
+   "rank": 12,
    "readme_excerpt": "Battery Hub reads the battery level of your wireless devices straight from their receivers, cables and Bluetooth, shows them on one live dashboard and in the system tray, and warns you before anything runs flat. It's free, open source and runs entirely on your PC.\n\n# Features\n\n• Every device in one place: mice, keyboards, headsets and controllers, each with a colour-coded charge ring.\n\n• Tray icons: a live battery indicator for each device, next to the clock.\n\n• History and estimates: 24-hour and 7-day charts, drain rate, time left and when it was last charged.\n\n• Low-battery alerts: a Windows notification at the level you choose, for all devices or one at a time.\n\n• Knows when a device is off: shows Asleep or off instead of an old reading.\n\n• Setup for unknown devices: a 30-second scan finds the battery level of devices that aren't recognised automatically.\n\n• Made for Windows 11: light and dark themes, a tray flyout, a reduce-motion option and automatic updates.",
-   "readme_chars": 19099,
+   "readme_chars": 19562,
    "ai": {
     "category": "기타",
     "summary_ko": "",
@@ -625,7 +535,7 @@
    "url": "https://github.com/s0ng1v/Octans",
    "description": "Real-time tray battery monitor for 2.4G & Bluetooth mice, keyboards, headsets & controllers (100+ brands). Native C, 0% CPU, <5 MB RAM — no bloated drivers.",
    "language": "C",
-   "stars": 408,
+   "stars": 417,
    "forks": 47,
    "topics": [
     "battery-monitor",
@@ -639,12 +549,12 @@
     "wireless-keyboard",
     "wireless-mouse"
    ],
-   "pushed_at": "2026-12-15T13:32:39Z",
+   "pushed_at": "2026-12-16T06:50:25Z",
    "matched_queries": [
     "battery in:name,description"
    ],
-   "stars_delta": 11,
-   "rank": 15,
+   "stars_delta": 20,
+   "rank": 13,
    "readme_excerpt": "在任务栏实时显示你的无线外设电量\n\n轻量原生 · 支持 2.4G 与蓝牙鼠键、耳机和手柄 · 常驻 0% CPU 、 &lt; 5 MB 内存 ，告别臃肿驱动\n\n# 功能亮点\n\n• 任务栏右下角一眼看电量：点击面板中任意设备卡片，即可将其直接固定到 Windows 系统托盘或直接在任务栏渲染电量胶囊（支持多台外设同屏、多显示器选择与纯任务栏独立模式）。\n\n• 常驻性能消耗极低：静默驻留托盘时 0% CPU、< 5 MB 内存，不加载任何显卡 3D 驱动或浏览器内核，闲置自动释放面板内存，全程零遥测（新安装默认开启自动检查更新，后台自动检查间隔为 24 小时，升级保留原有选择）。\n\n• 即装即用：支持 110+ 主流品牌的 2.4G 无线鼠标、键盘、耳机与手柄，自动监听 USB 2.4G 接收器热插拔与电脑休眠唤醒，无需运行驱动程序。\n\n# 下载与安装\n\n推荐直接下载安装程序 Octans-Setup-v2.1.17.exe，双击一键完成安装（自动配置开机静默启动并支持 Windows 系统标准卸载）：",
    "readme_chars": 9802,
    "ai": {
@@ -670,7 +580,7 @@
    "url": "https://github.com/hang-jin/editaplot",
    "description": "AI-guided editable scientific figures with Codex and local Origin/OriginPro",
    "language": "Python",
-   "stars": 1418,
+   "stars": 1427,
    "forks": 47,
    "topics": [
     "codex-skill",
@@ -681,12 +591,12 @@
     "xps",
     "xrd"
    ],
-   "pushed_at": "2026-12-15T07:30:41Z",
+   "pushed_at": "2026-12-15T20:21:39Z",
    "matched_queries": [
     "topic:xrd"
    ],
-   "stars_delta": 10,
-   "rank": 16,
+   "stars_delta": 19,
+   "rank": 14,
    "readme_excerpt": "把表格交给 Codex，把可编辑的科研图带回 Origin 理解数据 · 选择表达 · 定制样式 · 检查交付 三步开始 · 看图选模板 · 复制提示词 · 完整教程 · English\n\n我做 EditaPlot，是想少花一些时间反复调图，多留一些时间讨论数据本身。你把表格和想表达的问题告诉 Codex，它会先说明每列的用途，等你确认后，再调用本机 Origin 绘图和检查结果。\n\n它是一个 Codex Skill，不是独立绘图软件。你仍然可以在 Origin 中继续编辑曲线、坐标轴和图例；配色、线宽与版式也可以在已支持的范围内按你的需求调整。\n\n使用前提：Windows 10/11 x64 实体电脑 + Codex + 本机 Origin/OriginPro。 日常使用不需要提前打开 Origin；Mac、Linux、WSL 和虚拟机暂不支持。\n\n# 先看看能画什么\n\n这次我用原来的教学数据重画了全部 54 张示例图。光谱图把多条曲线的图例移到右侧，SHAP 汇总图给分组贡献留了独立一栏，热图的色标只标出六个数值。每份工程都在 Origin 中重新打开过，重导的 PNG 与首次交付图逐像素一致。\n\n从 45 个模板中选了四种不同的画法。点图放大，或打开下方的表格，看看需要准备哪些列。\n\n多阶段有向加权环形网络图\n\n图由 Origin 实机 使用合成教学数据生成，不代表实验或临床结论。\n\n光谱与热分析 · 荧光与时序信号 · 分布与组间差异 · 模型评估与解释 · 组成与流向 · 关系、矩阵与趋势 · 电化学与三维曲线\n\n浏览全部 45 条绘图路线 → 荧光 / EEG 研究信号 English gallery\n\n# 开始使用\n\n# 1 / 安装：这段话交给 Codex\n\n不会 GitHub 也没关系，把下面这段话复制给 Codex：\n\n请下载并保留完整仓库（包括 runtime），运行根目录 editaplot.cmd setup 和 doctor。 优先复用已有的 64 位 Python 3.11/3.12；需要安装 Python 时先问我。 不要安装或修改 Origin，不要修改注册表、DCOM，也不要申请管理员权限或控制鼠标。 完成后用中文告诉我环境是否就绪，再让我提供数据。",
    "readme_chars": 7312,
    "ai": {
@@ -712,8 +622,8 @@
    "url": "https://github.com/HeyOkay/HaloBattery",
    "description": "Battery levels for wireless devices in the Windows tray. C#/.NET NativeAOT with on-demand WinUI Settings.",
    "language": "C#",
-   "stars": 1020,
-   "forks": 132,
+   "stars": 1029,
+   "forks": 133,
    "topics": [
     "2-4ghz",
     "battery-monitor",
@@ -730,12 +640,12 @@
     "winui3",
     "wireless"
    ],
-   "pushed_at": "2026-12-15T08:46:31Z",
+   "pushed_at": "2026-12-16T10:03:10Z",
    "matched_queries": [
     "battery in:name,description"
    ],
-   "stars_delta": 9,
-   "rank": 17,
+   "stars_delta": 18,
+   "rank": 15,
    "readme_excerpt": "&emsp; English &#8202;·&#8202; &#8202;·&#8202; &emsp; &nbsp;\n\nSee your wireless devices’ battery levels in the Windows tray.\n\nA ring for your mouse, keyboard, headset and controller, each with its own low-battery alert.\n\nWindows 10 / 11 · x64 · Installer and portable ZIP\n\nSupport project via &nbsp; &ensp;\n\n# Features\n\n• Read the ring. With a 20% alert threshold, 21–30% is amber and 20% or less is red. Above 30%, the ring follows the tray theme. With charging animation enabled, a known level pulses green. If the device reports charging without a percentage, a green arc rotates.\n\n• Read the device directly. Halo Battery checks a 2.4 GHz receiver, a USB cable or Windows Bluetooth. You can close the vendor’s software.\n\n• Set up each device. Choose when each device needs attention. By default, alerts wait while a full-screen game is open.\n\nThe app supports 12 interface languages. It uses the Windows display language on first launch. You can change it in Settings.",
    "readme_chars": 5369,
    "ai": {
@@ -756,34 +666,36 @@
    "is_new": false
   },
   {
-   "full_name": "FoxSoftware-code/BatteryWatch",
-   "url": "https://github.com/FoxSoftware-code/BatteryWatch",
-   "description": "Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.",
-   "language": "Kotlin",
-   "stars": 66,
-   "forks": 5,
+   "full_name": "ssinder/bioinformatics-agent-skills",
+   "url": "https://github.com/ssinder/bioinformatics-agent-skills",
+   "description": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant.",
+   "language": "Python",
+   "stars": 128,
+   "forks": 13,
    "topics": [
-    "adb",
-    "android",
-    "android-app",
-    "battery",
-    "battery-life",
-    "battery-monitor",
-    "battery-saver",
-    "batterystats",
-    "jetpack-compose",
-    "kotlin",
-    "oneplus",
-    "shizuku"
+    "agent-skills",
+    "agent-skills-standard",
+    "bioinformatics",
+    "claude-code",
+    "claude-skills",
+    "computational-biology",
+    "literature-mining",
+    "molecular-dynamics",
+    "peptide-design",
+    "protein-structure",
+    "research-tools",
+    "rna-seq",
+    "scientific-visualization",
+    "single-cell"
    ],
-   "pushed_at": "2026-12-15T08:00:39Z",
+   "pushed_at": "2026-12-16T07:39:25Z",
    "matched_queries": [
-    "topic:battery"
+    "topic:molecular-dynamics"
    ],
-   "stars_delta": 8,
-   "rank": 18,
-   "readme_excerpt": "# BatteryWatch (Strażnik Baterii)\n\n🇬🇧 English · 🇵🇱 Polski\n\nAn Android app that shows what is really draining your battery and helps you fix it. It reads the same data the system uses (dumpsys batterystats, dumpsys cpuinfo), turns it into a readable diagnosis and suggests concrete fixes. Every fix can be undone.\n\n> No internet permission. All measurements and history stay on your phone. No ads, no trackers.\n\n> The interface is available in English and Polish and follows the system language. > On Android 13+ you can also pick it per app: Settings → Apps → BatteryWatch → Language.\n\n# Screenshots\n\nLive Charging Diagnosis History Actions\n\n# Features\n\n# Requirements\n\n• Android 12 (API 31) or newer. Developed and tested on a OnePlus CPH2609 running Android 16. On other phones some data may be missing or formatted differently. Please report it.\n\n• A computer with ADB, and USB or wireless debugging enabled on the phone.\n\n• Optional: Shizuku for actions that need shell privileges.",
-   "readme_chars": 11704,
+   "stars_delta": 17,
+   "rank": 16,
+   "readme_excerpt": "Turn any AI coding assistant into a computational biologist's research partner\n\n📖 Full documentation —— quick start, skill catalogue, methodology references, and troubleshooting\n\n# What is this\n\nA curated collection of Agent Skills for computational biology. Every skill is a standardized SKILL.md package that gives Claude Code, Cursor, Codex, and any other host supporting the open Agent Skills standard domain expertise, reproducible workflows, and validation checks — instead of another generalist that merely knows how to call an API.\n\nCoverage spans transcriptomics, single-cell analysis, protein structure, molecular dynamics, protein docking, inter-chain contact analysis with PyMOL visualization, antimicrobial peptide design, ML peptide generation, literature mining, NCBI BioProject metadata, and publication-grade figures.",
+   "readme_chars": 16488,
    "ai": {
     "category": "기타",
     "summary_ko": "",
@@ -806,7 +718,7 @@
    "url": "https://github.com/ResistanceTo/MiniWatts",
    "description": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake.",
    "language": "Swift",
-   "stars": 636,
+   "stars": 644,
    "forks": 41,
    "topics": [
     "battery",
@@ -827,10 +739,242 @@
     "topic:battery",
     "battery in:name,description"
    ],
-   "stars_delta": 7,
-   "rank": 19,
+   "stars_delta": 15,
+   "rank": 17,
    "readme_excerpt": "# MiniWatts\n\nAn iPhone and iPad battery and charging monitor built on Apple's private APIs. It reads the device's own power-management sensors — the ones iOS uses to run the charge — and shows what the charger is delivering, how much of it reaches the cell, where the rest goes as heat, and what every temperature sensor in the device is doing while it happens.\n\n> Sideload only. Private APIs mean this can never be on the App Store — you sign > and install it yourself. There is no network code of any kind: nothing it reads > leaves your phone.\n\n# Install\n\nDownload the latest MiniWatts-unsigned.ipa from Releases and sign it with your own Apple ID — Sideloadly, AltStore, SideStore and Xcode all do this. A free Apple ID works; the app then expires after seven days and you re-sign it.\n\nRequires iPhone or iPad, iOS 17 or later.\n\nOr add the source to SideStore or AltStore — including the SideStore bundled with LiveContainer — and install from there, so new versions show up as updates:",
    "readme_chars": 4676,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "full_name": "dikeckaan/mu300-linux",
+   "url": "https://github.com/dikeckaan/mu300-linux",
+   "description": "Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings",
+   "language": "C",
+   "stars": 1137,
+   "forks": 184,
+   "topics": [
+    "5g",
+    "embedded-linux",
+    "linux",
+    "linux-kernel",
+    "openwrt",
+    "ubuntu",
+    "unisoc",
+    "zte"
+   ],
+   "pushed_at": "2026-12-15T15:00:04Z",
+   "matched_queries": [
+    "battery in:name,description"
+   ],
+   "stars_delta": 13,
+   "rank": 18,
+   "readme_excerpt": "# Linux on the ZTE F50 / MU300, U30 Air and V50\n\nNews and new releases are announced on the Telegram channel: t.me/mu300project. Follow it to hear about updates first. Questions, help and chat with other users: the Telegram group\n\nThe ZTE F50 is a pocket 5G router. This project turns it into a small Linux computer: Ubuntu (24.04 or 26.04 LTS) or OpenWrt (plain, or with a control panel for the modem), with SSH, Wi-Fi, Bluetooth and its 5G modem working. Android stays on the device, and you can go back to it at any time.\n\nThink of it as a Raspberry Pi that already has a 5G modem, a Wi-Fi access point and 32 GB of storage inside.\n\nThe ZTE U30 Air (the same board and chip with a battery) and the ZTE V50 (two SIM slots, NFC, three front lamps) are supported too. The installer recognises which one it is talking to; see Supported devices.",
+   "readme_chars": 111496,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "full_name": "jackyzha0/quartz",
+   "url": "https://github.com/jackyzha0/quartz",
+   "description": "🌱 a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites",
+   "language": "TypeScript",
+   "stars": 13726,
+   "forks": 4164,
+   "topics": [
+    "digital-garden",
+    "networked-thought",
+    "obsidian",
+    "obsidian-md",
+    "quartz-ssg",
+    "static-site-generator"
+   ],
+   "pushed_at": "2026-12-15T22:53:20Z",
+   "matched_queries": [
+    "battery in:name,description"
+   ],
+   "stars_delta": 10,
+   "rank": 19,
+   "readme_excerpt": "# Quartz v5\n\n> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming\n\nQuartz is a set of tools that helps you publish your digital garden and notes as a website for free.\n\n🔗 Read the documentation and get started: https://quartz.jzhao.xyz/\n\nJoin the Discord Community",
+   "readme_chars": 485,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "full_name": "mohammadrezwankhan/matlab-simulink-energy-lab",
+   "url": "https://github.com/mohammadrezwankhan/matlab-simulink-energy-lab",
+   "description": "Run reduced-order battery, thermal, converter and BESS control models with transparent equations and repeatable testing.",
+   "language": "MATLAB",
+   "stars": 418,
+   "forks": 24,
+   "topics": [
+    "battery-modeling",
+    "battery-thermal-management",
+    "bess",
+    "control-systems",
+    "dc-dc-converter",
+    "engineering-education",
+    "extended-kalman-filter",
+    "grid-following",
+    "grid-forming",
+    "interactive-dashboard",
+    "matlab",
+    "model-based-design",
+    "power-electronics",
+    "simulation",
+    "simulink",
+    "state-of-charge"
+   ],
+   "pushed_at": "2026-12-12T23:04:20Z",
+   "matched_queries": [
+    "battery in:name,description"
+   ],
+   "stars_delta": 10,
+   "rank": 20,
+   "readme_excerpt": "Explore battery, thermal, converter, and BESS control models in Base MATLAB and Simulink, with runnable examples and inspectable assumptions.\n\nMATLAB quickstart · Model catalog · Example source · Evidence · Limits\n\n> Version 1.12.1 — 2026-11-22. Release archives, verification evidence, > and SHA-256 checksums are available on the releases page. > See release readiness and migration and the > commit-bound engineering evidence ledger for > the exact gates and the distinction between current source and historical CI.\n\nThe native repository contains Base MATLAB and generated Simulink models for batteries, thermal response, converters, and BESS control. A second-order response exercise develops control intuition before the bounded native examples.\n\nNative-source lesson guide · Offline interactive lab · Lesson configuration · Configuration schema\n\n# One-command MATLAB quickstart\n\nFrom the cloned repository root, with MATLAB installed:",
+   "readme_chars": 41898,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "full_name": "FoxSoftware-code/BatteryWatch",
+   "url": "https://github.com/FoxSoftware-code/BatteryWatch",
+   "description": "Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.",
+   "language": "Kotlin",
+   "stars": 67,
+   "forks": 5,
+   "topics": [
+    "adb",
+    "android",
+    "android-app",
+    "battery",
+    "battery-life",
+    "battery-monitor",
+    "battery-saver",
+    "batterystats",
+    "jetpack-compose",
+    "kotlin",
+    "oneplus",
+    "shizuku"
+   ],
+   "pushed_at": "2026-12-15T08:00:39Z",
+   "matched_queries": [
+    "topic:battery"
+   ],
+   "stars_delta": 9,
+   "rank": 21,
+   "readme_excerpt": "# BatteryWatch (Strażnik Baterii)\n\n🇬🇧 English · 🇵🇱 Polski\n\nAn Android app that shows what is really draining your battery and helps you fix it. It reads the same data the system uses (dumpsys batterystats, dumpsys cpuinfo), turns it into a readable diagnosis and suggests concrete fixes. Every fix can be undone.\n\n> No internet permission. All measurements and history stay on your phone. No ads, no trackers.\n\n> The interface is available in English and Polish and follows the system language. > On Android 13+ you can also pick it per app: Settings → Apps → BatteryWatch → Language.\n\n# Screenshots\n\nLive Charging Diagnosis History Actions\n\n# Features\n\n# Requirements\n\n• Android 12 (API 31) or newer. Developed and tested on a OnePlus CPH2609 running Android 16. On other phones some data may be missing or formatted differently. Please report it.\n\n• A computer with ADB, and USB or wireless debugging enabled on the phone.\n\n• Optional: Shizuku for actions that need shell privileges.",
+   "readme_chars": 11704,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "full_name": "K-Dense-AI/drug-discovery-agent-skills",
+   "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+   "description": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs.",
+   "language": "Python",
+   "stars": 91,
+   "forks": 15,
+   "topics": [
+    "agent-plugins",
+    "agent-skills",
+    "ai-agents",
+    "bioinformatics",
+    "cheminformatics",
+    "claude-code",
+    "computational-chemistry",
+    "deep-learning",
+    "deepchem",
+    "drug-discovery",
+    "knowledge-graph",
+    "llm",
+    "machine-learning",
+    "molecular-docking",
+    "molecular-dynamics",
+    "protein-design",
+    "python",
+    "rdkit",
+    "skills",
+    "structural-biology"
+   ],
+   "pushed_at": "2026-12-14T09:16:39Z",
+   "matched_queries": [
+    "topic:molecular-dynamics"
+   ],
+   "stars_delta": 8,
+   "rank": 22,
+   "readme_excerpt": "# Drug Discovery Agent Skills\n\nAgent Skills for small-molecule and protein therapeutics: target validation and human genetics, bioactivity and purchasable chemical space, generative design and retrosynthesis, docking, free energy and dynamics, ADMET and dose projection, protein, antibody, degrader and oligonucleotide design, and the clinical and regulatory record.\n\nThirty-seven skills that teach your coding agent the tools computational chemists and biologists actually use — how to install them, which API to call, what the parameters mean, and where each one breaks. The bundle runs end to end: resolve a disease to a target, check whether healthy humans have already lost it, pull the chemistry and structures that exist, find or design molecules, work out whether they can be made and what dose they would need, and check what the clinic already tried.",
+   "readme_chars": 18674,
    "ai": {
     "category": "기타",
     "summary_ko": "",
@@ -853,7 +997,7 @@
    "url": "https://github.com/Elwyn921/ConcreteBench",
    "description": "The largest open dataset of concrete mix designs and compressive strengths: 87,918 records and 69,255 de-duplicated tests from 81 public deposits, each traced to its source. Python loader.",
    "language": "Python",
-   "stars": 17,
+   "stars": 18,
    "forks": 7,
    "topics": [
     "benchmark",
@@ -882,8 +1026,8 @@
     "topic:materials-science",
     "topic:materials-informatics"
    ],
-   "stars_delta": 7,
-   "rank": 20,
+   "stars_delta": 8,
+   "rank": 23,
    "readme_excerpt": "The largest open dataset of concrete mix designs and compressive strengths, de-duplicated and traced to its public sources.\n\nConcreteBench is the largest and most complete open dataset of concrete mix proportions and compressive strength, built for machine learning and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests. It covers normal, high-performance and ultra-high-performance concrete (UHPC), self-compacting, recycled-aggregate, fibre-reinforced, geopolymer and alkali-activated concrete, and mortar. Every record is traced to its public source deposit and original file (sheet and row where recorded); copies of a test across deposits are linked, so each test is\n\nUse the data. One table in common units (mix in kg/m³, age in days, strength in MPa), selectable by material family. → Column reference",
    "readme_chars": 6711,
    "ai": {
@@ -904,51 +1048,11 @@
    "is_new": true
   },
   {
-   "full_name": "jackyzha0/quartz",
-   "url": "https://github.com/jackyzha0/quartz",
-   "description": "🌱 a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites",
-   "language": "TypeScript",
-   "stars": 13722,
-   "forks": 4163,
-   "topics": [
-    "digital-garden",
-    "networked-thought",
-    "obsidian",
-    "obsidian-md",
-    "quartz-ssg",
-    "static-site-generator"
-   ],
-   "pushed_at": "2026-12-15T15:46:29Z",
-   "matched_queries": [
-    "battery in:name,description"
-   ],
-   "stars_delta": 6,
-   "rank": 21,
-   "readme_excerpt": "# Quartz v5\n\n> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming\n\nQuartz is a set of tools that helps you publish your digital garden and notes as a website for free.\n\n🔗 Read the documentation and get started: https://quartz.jzhao.xyz/\n\nJoin the Discord Community",
-   "readme_chars": 485,
-   "ai": {
-    "category": "기타",
-    "summary_ko": "",
-    "description_ko": "",
-    "confidence": "low",
-    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
-    "relevant": false,
-    "relevance_reason": "AI 처리 실패",
-    "category_reason": "",
-    "llm_issues": []
-   },
-   "warnings": [
-    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
-   ],
-   "streak": 1,
-   "is_new": false
-  },
-  {
    "full_name": "qu1ncky/BatteryTray",
    "url": "https://github.com/qu1ncky/BatteryTray",
    "description": "Battery level of wireless headsets, mice, keyboards, controllers and AirPods in the Windows tray and the Mac menu bar, with low battery reminders. Razer, Logitech, SteelSeries, HyperX, Corsair, Bluetooth. No vendor software.",
    "language": "Rust",
-   "stars": 107,
+   "stars": 108,
    "forks": 9,
    "topics": [
     "airpods",
@@ -976,8 +1080,8 @@
    "matched_queries": [
     "topic:battery"
    ],
-   "stars_delta": 6,
-   "rank": 22,
+   "stars_delta": 7,
+   "rank": 24,
    "readme_excerpt": "# BatteryTray\n\nThe battery level of your wireless headset, mouse, keyboard and controller — on the Windows taskbar and in the Mac menu bar.\n\nFree and open source · no account, no vendor software · how to install · release notes\n\n• One app for all your devices. Gaming mice, keyboards and headsets from Razer, Logitech, SteelSeries, HyperX, Corsair, ASUS ROG and dozens of other brands through their 2.4 GHz receivers, plus Xbox and DualSense controllers, AirPods and any Bluetooth device whose level the system knows. Supported devices\n\n• Always in sight. Next to the clock on Windows and in the Mac menu bar, in a warning color when a device runs low.\n\n• A reminder you won't miss, before a battery dies mid-game or mid-call. Do Not Disturb doesn't hide it.\n\n• Over games: turn on the overlay in Settings → Overlay, and Ctrl + Alt + V ( ⌃⌥V on a Mac) shows every device's level for five seconds.",
    "readme_chars": 4458,
    "ai": {
@@ -998,134 +1102,32 @@
    "is_new": false
   },
   {
-   "full_name": "mohammadrezwankhan/matlab-simulink-energy-lab",
-   "url": "https://github.com/mohammadrezwankhan/matlab-simulink-energy-lab",
-   "description": "Run reduced-order battery, thermal, converter and BESS control models with transparent equations and repeatable testing.",
-   "language": "MATLAB",
-   "stars": 413,
-   "forks": 24,
+   "full_name": "SpriteOvO/AirPodsDesktop",
+   "url": "https://github.com/SpriteOvO/AirPodsDesktop",
+   "description": "☄️ AirPods desktop user experience enhancement program, for Windows and Linux (WIP)",
+   "language": "C++",
+   "stars": 4049,
+   "forks": 254,
    "topics": [
-    "battery-modeling",
-    "battery-thermal-management",
-    "bess",
-    "control-systems",
-    "dc-dc-converter",
-    "engineering-education",
-    "extended-kalman-filter",
-    "grid-following",
-    "grid-forming",
-    "interactive-dashboard",
-    "matlab",
-    "model-based-design",
-    "power-electronics",
-    "simulation",
-    "simulink",
-    "state-of-charge"
-   ],
-   "pushed_at": "2026-12-12T23:04:20Z",
-   "matched_queries": [
-    "battery in:name,description"
-   ],
-   "stars_delta": 5,
-   "rank": 23,
-   "readme_excerpt": "Explore battery, thermal, converter, and BESS control models in Base MATLAB and Simulink, with runnable examples and inspectable assumptions.\n\nMATLAB quickstart · Model catalog · Example source · Evidence · Limits\n\n> Version 1.12.1 — 2026-11-22. Release archives, verification evidence, > and SHA-256 checksums are available on the releases page. > See release readiness and migration and the > commit-bound engineering evidence ledger for > the exact gates and the distinction between current source and historical CI.\n\nThe native repository contains Base MATLAB and generated Simulink models for batteries, thermal response, converters, and BESS control. A second-order response exercise develops control intuition before the bounded native examples.\n\nNative-source lesson guide · Offline interactive lab · Lesson configuration · Configuration schema\n\n# One-command MATLAB quickstart\n\nFrom the cloned repository root, with MATLAB installed:",
-   "readme_chars": 41898,
-   "ai": {
-    "category": "기타",
-    "summary_ko": "",
-    "description_ko": "",
-    "confidence": "low",
-    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
-    "relevant": false,
-    "relevance_reason": "AI 처리 실패",
-    "category_reason": "",
-    "llm_issues": []
-   },
-   "warnings": [
-    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
-   ],
-   "streak": 1,
-   "is_new": false
-  },
-  {
-   "full_name": "K-Dense-AI/drug-discovery-agent-skills",
-   "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
-   "description": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs.",
-   "language": "Python",
-   "stars": 88,
-   "forks": 13,
-   "topics": [
-    "agent-plugins",
-    "agent-skills",
-    "ai-agents",
-    "bioinformatics",
-    "cheminformatics",
-    "claude-code",
-    "computational-chemistry",
-    "deep-learning",
-    "deepchem",
-    "drug-discovery",
-    "knowledge-graph",
-    "llm",
-    "machine-learning",
-    "molecular-docking",
-    "molecular-dynamics",
-    "protein-design",
-    "python",
-    "rdkit",
-    "skills",
-    "structural-biology"
-   ],
-   "pushed_at": "2026-12-14T09:16:39Z",
-   "matched_queries": [
-    "topic:molecular-dynamics"
-   ],
-   "stars_delta": 5,
-   "rank": 24,
-   "readme_excerpt": "# Drug Discovery Agent Skills\n\nAgent Skills for small-molecule and protein therapeutics: target validation and human genetics, bioactivity and purchasable chemical space, generative design and retrosynthesis, docking, free energy and dynamics, ADMET and dose projection, protein, antibody, degrader and oligonucleotide design, and the clinical and regulatory record.\n\nThirty-seven skills that teach your coding agent the tools computational chemists and biologists actually use — how to install them, which API to call, what the parameters mean, and where each one breaks. The bundle runs end to end: resolve a disease to a target, check whether healthy humans have already lost it, pull the chemistry and structures that exist, find or design molecules, work out whether they can be made and what dose they would need, and check what the clinic already tried.",
-   "readme_chars": 18674,
-   "ai": {
-    "category": "기타",
-    "summary_ko": "",
-    "description_ko": "",
-    "confidence": "low",
-    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
-    "relevant": false,
-    "relevance_reason": "AI 처리 실패",
-    "category_reason": "",
-    "llm_issues": []
-   },
-   "warnings": [
-    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
-   ],
-   "streak": 1,
-   "is_new": false
-  },
-  {
-   "full_name": "AstriaFR/ACol-Battery",
-   "url": "https://github.com/AstriaFR/ACol-Battery",
-   "description": "面向已 Root Android 设备的电池与性能监测工具：提供充放电记录、耗电与使用时间分析、电池健康趋势、游戏性能统计与顶部悬浮监视，并为兼容的 OPLUS（OPPO / 一加 / 真我）设备提供电池与充电参数控制。",
-   "language": "Java",
-   "stars": 87,
-   "forks": 7,
-   "topics": [
-    "android",
+    "airpods",
     "battery",
-    "battery-monitor",
-    "coloros",
-    "kernelsu",
-    "performance-monitoring",
-    "realme-ui",
-    "root"
+    "bluetooth",
+    "desktop",
+    "helper",
+    "media-control",
+    "monitor",
+    "power",
+    "tool",
+    "windows"
    ],
-   "pushed_at": "2026-12-14T15:51:01Z",
+   "pushed_at": "2026-12-03T10:55:17Z",
    "matched_queries": [
     "topic:battery"
    ],
-   "stars_delta": 5,
+   "stars_delta": 6,
    "rank": 25,
-   "readme_excerpt": "# ACol 电池\n\n面向已 Root Android 设备的电池与性能监测工具：提供充放电记录、耗电与使用时间分析、电池健康趋势、游戏性能统计与顶部悬浮监视，并为兼容的 OPLUS（OPPO / 一加 / 真我）设备提供电池与充电参数控制。\n\n# 安装与使用\n\n• 运行要求：Android 13 及以上、ARM64 架构、可授予 Root 权限。通用电池接口即可使用基础充放电记录；详细电池信息与参数设置需要设备提供对应的 OPLUS 厂商节点。\n\n• 快速上手：安装 APK 后首次打开并授予 Root 权限，应用会自动检测可用接口并部署独立后台。即使部分接口受限，也可按提示正常使用；若初始化失败，可在错误报告中查看原因。\n\n• 日常记录：开启记录后，在「首页」看实时数据、在「记录」回看曲线与耗电统计、在「设置」调整采样间隔。关闭应用界面后，独立后台会继续低开销记录。\n\n• 参数设置（OPLUS 机型）：可从「设置 → 参数设置」或「电池信息」温度栏进入，调整前建议先查看页内「参数说明」。手动修改默认开启「自动恢复」，随时可单项或右上角一键「恢复默认」交回厂商策略：\n\n• 解容：下调截止电压（GAUGE_TERM_VOLTAGE）与软件关机电压（GAUGE_SHUTDOWN_VOLTAGE）可释放低电量段可用容量，按 FV_DEC 调整浮充降压修正（DEC_DELTA）可抵消厂商浮充降压。调整截止电压后通常需完成一次 100%–1%–100% 完整循环重新校准容量。\n\n• 充电加速：支持在通过接口校验的 UFCS、PPS 或 SUPERVOOC 快充中，按目标温度（默认 43 °C）与最大电流（默认 8 A）动态控流，内置过温（48 °C）与单芯过压暂停保护，电量达到 96% 或快充后段因电压限流使协议设定电流降至 2 A 及以下时自动交回系统。也可通过控制中心磁贴快捷开关。\n\n# 主要功能\n\n• 实时状态：首页实时展示电量、剩余容量、电流、电压、温度与功耗。\n\n• 充放电记录：自动划分充电与放电过程，支持按类型/年月筛选与收藏；详情页提供可缩放原始曲线与 CSV 导出，可开启通知栏常驻摘要。\n\n• 耗电分析与续航估算：拆分亮屏/息屏、分时及应用耗电，支持查看普通放电速率，并结合当前状态与使用强度估算剩余能量与亮屏续航。",
-   "readme_chars": 2003,
+   "readme_excerpt": "Enhance your AirPods experience on Windows\n\n# 🔍 Preview\n\n# ✨ Features\n\n• 🔋 Battery information in the notification area.\n\n• 👂 Automatic ear detection and media playback control.\n\n• 🚀 Low audio latency mode.\n\n• 🌈 Animated device popups and light, dark, or system themes.\n\n# 💻 System requirements\n\nOfficial builds support Windows 10 1809 or newer and Windows 11 on x64. 32-bit Windows and ARM64 are not supported. Existing Qt 5/Win32 users can migrate through the in-app updater while keeping\n\n# 🛠️ Build and test\n\nSee the Build Instructions for Windows prerequisites, build commands, and tests.\n\n# 🤝 Contribute\n\nAirPodsDesktop is an open source project, here are some ways you can contribute:\n\n• Open an issue to report bugs or suggest new features.\n\n• Submit a PR to fix bugs, improve documentation, or add features.\n\n• Translate to other languages or improve existing translations.",
+   "readme_chars": 3045,
    "ai": {
     "category": "기타",
     "summary_ko": "",
@@ -1138,7 +1140,6 @@
     "llm_issues": []
    },
    "warnings": [
-    "README가 중국어 위주",
     "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
    ],
    "streak": 1,
