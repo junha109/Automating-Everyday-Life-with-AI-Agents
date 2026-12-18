@@ -1,0 +1,438 @@
+{
+ "date": "2026-12-18",
+ "tab": "trending",
+ "status": "ok",
+ "model": "claude-haiku-4-5",
+ "prompt_version": "v2",
+ "temperature": 0.0,
+ "category_counts": {
+  "LLM·에이전트": 0,
+  "AI/ML (그 외)": 0,
+  "Web·Frontend": 0,
+  "DevTools·CLI": 0,
+  "Infra·Cloud·DevOps": 0,
+  "Data·DB": 0,
+  "Security": 0,
+  "Mobile·Desktop 앱": 0,
+  "학습자료": 0,
+  "기타": 11
+ },
+ "repos": [
+  {
+   "rank": 1,
+   "full_name": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "description": "OpenAI Plugins",
+   "language": "JavaScript",
+   "stars": 11336,
+   "forks": 1343,
+   "stars_today": 1248,
+   "topics": [],
+   "readme_excerpt": "# Plugins\n\nThis repository contains a curated collection of Codex plugin examples.\n\nEach plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files.\n\nThe default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separate\n\nHighlighted richer examples in this repo include:\n\n• plugins/figma for use_figma, Code to Canvas, Code Connect, and design system rules\n\n• plugins/notion for planning, research, meetings, and knowledge capture\n\n• plugins/build-ios-apps for SwiftUI implementation, refactors, performance, and debugging\n\n• plugins/build-macos-apps for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance\n\n• plugins/build-web-apps for deployment, UI, payments, and database workflows",
+   "readme_chars": 1277,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 2,
+   "full_name": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "language": "Shell",
+   "stars": 350963,
+   "forks": 29754,
+   "stars_today": 1347,
+   "topics": [],
+   "readme_excerpt": "# Skills For Real Engineers\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\n\nIf you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:\n\nSign Up To The Newsletter\n\n# Installation (30-second setup)\n\nA plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.\n\n# 1. Get the skills\n\nUpdates itself by default.\n\nUpdates itself at startup.\n\nGitHub Copilot (CLI and VS Code)",
+   "readme_chars": 15833,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 3,
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "language": "HTML",
+   "stars": 72610,
+   "forks": 7106,
+   "stars_today": 1265,
+   "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "best-practices",
+    "boris",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "claude-code-agents",
+    "claude-code-best-practices",
+    "claude-code-commands",
+    "claude-code-skills",
+    "context-engineering",
+    "pakistan",
+    "pakistani-developer",
+    "vibe-coding"
+   ],
+   "readme_excerpt": "# claude-code-best-practice\n\nfrom vibe coding to agentic engineering - practice makes claude perfect\n\n= Agents · = Commands · = Skills\n\nBoris Cherny on X ( tweet 1 · tweet 2 · tweet 3 )\n\n> Visit the How to Use section to take full advantage of this repo.\n\n# 🧠 CONCEPTS\n\n# 🔥 Hot\n\nSee orchestration-workflow for implementation details of Command → Agent → Skill pattern.\n\n# ⚙️ DEVELOPMENT WORKFLOWS\n\nAll major workflows converge on the same architectural pattern: Research → Plan → Execute → Review → Ship\n\n> Note: yellow tags are sub-loops — steps that repeat inside a parent step (e.g. per task, per story, or until a verify condition passes).\n\n# Others\n\n• Andrej Karpathy (Founding Member, OpenAI) Workflow\n\n• Peter Steinberger (Creator of OpenClaw) Workflow\n\n• Boris Cherny (Creator of Claude Code) Workflow — 13 Tips · 10 Tips · 12 Tips · 2 Tips · 15 Tips · 6 Tips\n\n• Thariq (Anthropic) Workflow — Skills · Session Management",
+   "readme_chars": 51500,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 4,
+   "full_name": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "language": "Python",
+   "stars": 6032,
+   "forks": 645,
+   "stars_today": 265,
+   "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+   ],
+   "readme_excerpt": "# Gemini API skills\n\nA library of skills for the Gemini API, SDK and model interactions.\n\n# About\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly.\n\nThis leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like [thought\n\nSkills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API.\n\n# Performance\n\nOur evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro. For more details, see our blog post: Closing the knowledge gap with agent skills.",
+   "readme_chars": 5821,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 5,
+   "full_name": "danieldaeschle/rusty-teams",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "language": "Rust",
+   "stars": 3084,
+   "forks": 328,
+   "stars_today": 670,
+   "topics": [
+    "artcraft",
+    "gpui",
+    "ms-teams",
+    "rust"
+   ],
+   "readme_excerpt": "# Rusty Teams\n\nA native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.\n\nInstall · Features · How it works · Roadmap · Discord\n\n> Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time.\n\n# Install\n\nOn Windows, run the installer from Releases. Then sign in with your work account: nothing to register, so it works in company tenants too.\n\n> The macOS app is not notarized yet (#876), so macOS blocks the first start. Allow it under System Settings > Privacy & Security > Open Anyway.\n\nA nightly updates to newer nightlies and then to the next release. Homebrew installs update with brew upgrade.\n\n# Features\n\n• Pin order, chat folders, hidden teams, Muted and Meeting chats sections\n\n• Channel posts as in Teams: one card per post, latest replies, inline reply, posts with a subject\n\n• Channel tabs, Shared tab, per-channel notifications",
+   "readme_chars": 13066,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 6,
+   "full_name": "gofiber/fiber",
+   "url": "https://github.com/gofiber/fiber",
+   "description": "⚡️ Express inspired web framework written in Go",
+   "language": "Go",
+   "stars": 40992,
+   "forks": 2251,
+   "stars_today": 385,
+   "topics": [
+    "express",
+    "expressjs",
+    "fast",
+    "fiber",
+    "flexible",
+    "framework",
+    "friendly",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "hacktoberfest2020",
+    "nodejs",
+    "performance",
+    "rest-api",
+    "web"
+   ],
+   "readme_excerpt": "Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind.\n\nTool Sponsors - supporting Fiber with free IDE licenses and AI credits\n\n# ⚙️ Installation\n\nFiber requires Go version 1.26 or higher to run. If you need to install or upgrade Go, visit the official Go download page. To start setting up your project, create a new directory for your project and navigate into it. Then, initialize your project with Go modules by executing the following command in your terminal:\n\nTo learn more about Go modules and how they work, you can check out the Using Go Modules blog post.\n\nAfter setting up your project, you can install Fiber with the go get command:\n\nThis command fetches the Fiber package and adds it to your project's dependencies.",
+   "readme_chars": 29769,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 7,
+   "full_name": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "language": "Python",
+   "stars": 65382,
+   "forks": 11585,
+   "stars_today": 218,
+   "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+   ],
+   "readme_excerpt": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars.\n\nTry it on a comma four\n\nQuick start: bash <(curl -fsSL openpilot.comma.ai)\n\n# Using openpilot in a car\n\nTo use openpilot in a car, you need four things:\n\n• Supported Device: a comma four, available at comma.ai/shop/comma-four.\n\n• Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version.\n\n• Supported Car: Ensure that you have one of the 325+ supported cars.\n\n• Car Harness: You will also need a car harness to connect your comma four to your car.\n\nWe have detailed instructions for how to install the harness and device in a car. Note that it's possible to run openpilot on other hardware, although it's not plug-and-play.\n\n# Branches\n\nRunning master and other branches directly is supported, but it's recommended to run one of the following prebuilt branches:",
+   "readme_chars": 6569,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 8,
+   "full_name": "aquasecurity/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "language": "Go",
+   "stars": 40835,
+   "forks": 1082,
+   "stars_today": 369,
+   "topics": [
+    "containers",
+    "devsecops",
+    "docker",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "iac",
+    "infrastructure-as-code",
+    "kubernetes",
+    "misconfiguration",
+    "security",
+    "security-tools",
+    "vulnerability",
+    "vulnerability-detection",
+    "vulnerability-scanners"
+   ],
+   "readme_excerpt": "Trivy (pronunciation) is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues.\n\nTargets (what Trivy can scan):\n\nScanners (what Trivy can find there):\n\n• OS packages and software dependencies in use (SBOM)\n\n• IaC issues and misconfigurations\n\n• Sensitive information and secrets\n\nTrivy supports most popular programming languages, operating systems, and platforms. For a complete list, see the [Scanning Coverage] page.\n\nTo learn more, go to the Trivy homepage for feature highlights, or to the Documentation site for detailed information.\n\n# Quick Start\n\n# Get Trivy\n\nTrivy is available in most common distribution channels. The full list of installation options is available in the [Installation] page. Here are a few popular examples:\n\n• See [Installation] for more",
+   "readme_chars": 5239,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 9,
+   "full_name": "Zaneris/passenger",
+   "url": "https://github.com/Zaneris/passenger",
+   "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+   "language": "C#",
+   "stars": 2174,
+   "forks": 152,
+   "stars_today": 386,
+   "topics": [
+    "avalonia",
+    "csharp",
+    "debugger",
+    "dotnet",
+    "ide",
+    "mcp",
+    "profiler",
+    "roslyn"
+   ],
+   "readme_excerpt": "# Passenger\n\nDebugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to it, read every line's values, change the code while it runs, see where the time and memory go, query and edit your databases, watch your XAML take shape as you type, and debug every service of a compose file or an Aspire app. Your coding agent can use all of it too. Built on .NET 11, it reads C# 15 and steps runtime async as written (.NET 11). Free and open source under MIT, for Windows, macOS and Linux (installing), in English and ten more languages (your language).\n\nWhat's new in 0.5.7 • What it does • Your coding agent •\n\nTools like these are usually found in paid IDEs or add-ons. In Passenger they are part of the IDE, free and open source under MIT, for work and personal projects alike, with no account, no license key and no telemetry:\n\n• Step back debugging, on from the first session: every program you debug records as it runs, so from any stop, an",
+   "readme_chars": 31738,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 10,
+   "full_name": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "stars": 19262,
+   "forks": 3258,
+   "stars_today": 1419,
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai",
+    "hacking",
+    "langchain",
+    "langgraph",
+    "llm",
+    "pentest",
+    "pentesting"
+   ],
+   "readme_excerpt": "Decepticon — Autonomous Red Team Agent\n\n> What you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer.\n\n\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"\n\n# Coming soon: Self-hosted web workspace\n\nThe desktop app is taking longer than I thought. In the meantime, I figured I’d release the web app we used to charge for as a free, self-hosted Docker image.\n\nThe web workspace brings the terminal, browser, Ghidra, and BloodHound together in one place. You can watch the agents use them live, right from your browser.\n\nTry the interactive preview\n\n# WEB DEMO\n\n# Install\n\nThese commands install the current OSS release. The launcher starts the services on your machine with Docker Compose and opens the terminal CLI.",
+   "readme_chars": 14589,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 11,
+   "full_name": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "language": "Shell",
+   "stars": 339846,
+   "forks": 30260,
+   "stars_today": 571,
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+   ],
+   "readme_excerpt": "# Superpowers\n\nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\n# Table of Contents\n\n• When Something Goes Wrong\n\n# How it works\n\nIt starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do.\n\nOnce it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest.\n\nAfter you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY.",
+   "readme_chars": 14870,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  }
+ ]
+}
