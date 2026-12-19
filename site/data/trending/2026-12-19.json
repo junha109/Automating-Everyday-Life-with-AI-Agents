@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-19",
+ "tab": "trending",
+ "status": "ok",
+ "model": "claude-haiku-4-5",
+ "prompt_version": "v2",
+ "temperature": 0.0,
+ "category_counts": {
+  "LLM·에이전트": 0,
+  "AI/ML (그 외)": 0,
+  "Web·Frontend": 0,
+  "DevTools·CLI": 0,
+  "Infra·Cloud·DevOps": 0,
+  "Data·DB": 0,
+  "Security": 0,
+  "Mobile·Desktop 앱": 0,
+  "학습자료": 0,
+  "기타": 13
+ },
+ "repos": [
+  {
+   "rank": 1,
+   "full_name": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "language": "Shell",
+   "stars": 352112,
+   "forks": 29851,
+   "stars_today": 1243,
+   "topics": [],
+   "readme_excerpt": "# Skills For Real Engineers\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\n\nIf you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:\n\nSign Up To The Newsletter\n\n# Installation (30-second setup)\n\nA plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.\n\n# 1. Get the skills\n\nUpdates itself by default.\n\nUpdates itself at startup.\n\nGitHub Copilot (CLI and VS Code)",
+   "readme_chars": 15833,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 4,
+   "is_new": false
+  },
+  {
+   "rank": 2,
+   "full_name": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "language": "TypeScript",
+   "stars": 4113,
+   "forks": 282,
+   "stars_today": 677,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "readme_excerpt": "Watch with sound · 60 seconds · 1080p60 ·\n\nCinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it.\n\nThis one-minute showcase was made with Studio. The clips are examples of films you can make.\n\nTry the edit · Study the cut ·\n\n# Install Studio\n\nChoose one installation method. For the standalone skill, run this in your terminal.\n\nOr copy skills/cinetic-studio into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a .skill file. Pick one. Keep the folder name and contents intact.\n\n# Codex and Claude Code plugins\n\nBoth plugins include Studio and the Cinetic 2 Remotion kit. For new films, ask your agent to use Cinetic Studio. Existing projects can continue using cinetic.\n\nCodex CLI · Run these commands in your terminal.",
+   "readme_chars": 5976,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 3,
+   "full_name": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "description": "OpenAI Plugins",
+   "language": "JavaScript",
+   "stars": 12027,
+   "forks": 1405,
+   "stars_today": 1136,
+   "topics": [],
+   "readme_excerpt": "# Plugins\n\nThis repository contains a curated collection of Codex plugin examples.\n\nEach plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/, .app.json, .mcp.json, plugin-level agents/, commands/, hooks.json, assets/, and other supporting files.\n\nThe default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separate\n\nHighlighted richer examples in this repo include:\n\n• plugins/figma for use_figma, Code to Canvas, Code Connect, and design system rules\n\n• plugins/notion for planning, research, meetings, and knowledge capture\n\n• plugins/build-ios-apps for SwiftUI implementation, refactors, performance, and debugging\n\n• plugins/build-macos-apps for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance\n\n• plugins/build-web-apps for deployment, UI, payments, and database workflows",
+   "readme_chars": 1277,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 4,
+   "is_new": false
+  },
+  {
+   "rank": 4,
+   "full_name": "php/php-src",
+   "url": "https://github.com/php/php-src",
+   "description": "The PHP Interpreter",
+   "language": "C",
+   "stars": 41994,
+   "forks": 8564,
+   "stars_today": 24,
+   "topics": [],
+   "readme_excerpt": "# The PHP Interpreter\n\nPHP is a popular general-purpose scripting language that is especially suited to web development. Fast, flexible and pragmatic, PHP powers everything from your blog to the most popular websites in the world.\n\nPHP is distributed under the Modified BSD License\n\n# Documentation\n\nThe PHP manual is available at php.net/docs.\n\n# Installation\n\n# Prebuilt packages and binaries\n\nPrebuilt packages and binaries can be used to get up and running fast with PHP.\n\nFor Windows, the PHP binaries can be obtained from windows.php.net. After extracting the archive the .exe files are ready to use.\n\nFor other systems, see the installation chapter.\n\n# Building PHP source code\n\nFor Windows, see Build your own PHP on Windows.\n\nFor a minimal PHP build from Git, you will need autoconf, bison, and re2c. For a default build, you will additionally need libxml2 and libsqlite3.\n\nOn Ubuntu, you can install these using:\n\nOn Fedora, you can install these using:",
+   "readme_chars": 5053,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 5,
+   "full_name": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "language": "Python",
+   "stars": 6610,
+   "forks": 679,
+   "stars_today": 718,
+   "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+   ],
+   "readme_excerpt": "# Gemini API skills\n\nA library of skills for the Gemini API, SDK and model interactions.\n\n# About\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly.\n\nThis leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like [thought\n\nSkills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API.\n\n# Performance\n\nOur evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro. For more details, see our blog post: Closing the knowledge gap with agent skills.",
+   "readme_chars": 5821,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 6,
+   "full_name": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "language": "Python",
+   "stars": 65858,
+   "forks": 11619,
+   "stars_today": 719,
+   "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+   ],
+   "readme_excerpt": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars.\n\nTry it on a comma four\n\nQuick start: bash <(curl -fsSL openpilot.comma.ai)\n\n# Using openpilot in a car\n\nTo use openpilot in a car, you need four things:\n\n• Supported Device: a comma four, available at comma.ai/shop/comma-four.\n\n• Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version.\n\n• Supported Car: Ensure that you have one of the 325+ supported cars.\n\n• Car Harness: You will also need a car harness to connect your comma four to your car.\n\nWe have detailed instructions for how to install the harness and device in a car. Note that it's possible to run openpilot on other hardware, although it's not plug-and-play.\n\n# Branches\n\nRunning master and other branches directly is supported, but it's recommended to run one of the following prebuilt branches:",
+   "readme_chars": 6569,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 7,
+   "full_name": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "language": "HTML",
+   "stars": 73644,
+   "forks": 7146,
+   "stars_today": 1184,
+   "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "best-practices",
+    "boris",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "claude-code-agents",
+    "claude-code-best-practices",
+    "claude-code-commands",
+    "claude-code-skills",
+    "context-engineering",
+    "pakistan",
+    "pakistani-developer",
+    "vibe-coding"
+   ],
+   "readme_excerpt": "# claude-code-best-practice\n\nfrom vibe coding to agentic engineering - practice makes claude perfect\n\n= Agents · = Commands · = Skills\n\nBoris Cherny on X ( tweet 1 · tweet 2 · tweet 3 )\n\n> Visit the How to Use section to take full advantage of this repo.\n\n# 🧠 CONCEPTS\n\n# 🔥 Hot\n\nSee orchestration-workflow for implementation details of Command → Agent → Skill pattern.\n\n# ⚙️ DEVELOPMENT WORKFLOWS\n\nAll major workflows converge on the same architectural pattern: Research → Plan → Execute → Review → Ship\n\n> Note: yellow tags are sub-loops — steps that repeat inside a parent step (e.g. per task, per story, or until a verify condition passes).\n\n# Others\n\n• Andrej Karpathy (Founding Member, OpenAI) Workflow\n\n• Peter Steinberger (Creator of OpenClaw) Workflow\n\n• Boris Cherny (Creator of Claude Code) Workflow — 13 Tips · 10 Tips · 12 Tips · 2 Tips · 15 Tips · 6 Tips\n\n• Thariq (Anthropic) Workflow — Skills · Session Management",
+   "readme_chars": 51713,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 8,
+   "full_name": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "language": "Shell",
+   "stars": 340479,
+   "forks": 30300,
+   "stars_today": 712,
+   "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+   ],
+   "readme_excerpt": "# Superpowers\n\nSuperpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\n# Table of Contents\n\n• When Something Goes Wrong\n\n# How it works\n\nIt starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do.\n\nOnce it's teased a spec out of the conversation, it shows it to you in chunks short enough to actually read and digest.\n\nAfter you've signed off on the design, your agent puts together an implementation plan that's clear enough for an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing to follow. It emphasizes true red/green TDD, YAGNI (You Aren't Gonna Need It), and DRY.",
+   "readme_chars": 14870,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 9,
+   "full_name": "unitycatalog/unitycatalog",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "description": "Open, Multi-modal Catalog for Data & AI",
+   "language": "Java",
+   "stars": 4054,
+   "forks": 759,
+   "stars_today": 68,
+   "topics": [
+    "apache-iceberg",
+    "apache-spark",
+    "catalog-managed-tables",
+    "delta-lake",
+    "iceberg-rest-catalog",
+    "unity-catalog"
+   ],
+   "readme_excerpt": "# Unity Catalog: Open, Multimodal Catalog for Data, AI & Context\n\nUnity Catalog is the industry’s only universal governance and ontology platform for data, AI, and agents.\n\n• Unified catalog for data and AI - Govern, audit and secure tabular data, unstructured assets, agents, MCPs and AI assets with a single interface.\n\n• Unity Ontology (prototype, coming in 1.0) - An open, governed context layer for AI agents and people—combining curated business definitions (Pages), synced external knowledge (Snippets), Domains, RDF/OWL interchange, and a built-in MCP endpoint.\n\n• Open source API and implementation - OpenAPI spec and OSS implementation (Apache 2.0 license). It is also compatible with Apache Hive's metastore API and Apache Iceberg's REST catalog API. Unity Catalog is currently a sandbox project with LF AI and Data Foundation (part of the Linux Foundation).\n\n• Multimodal interface supports any format, engine, and asset",
+   "readme_chars": 12775,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 10,
+   "full_name": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "language": "Rust",
+   "stars": 10601,
+   "forks": 888,
+   "stars_today": 24,
+   "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source",
+    "privacy",
+    "rust",
+    "sqlite",
+    "typescript",
+    "whisper"
+   ],
+   "readme_excerpt": "The local-first, open-source AI notepad for meetings.\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nOn macOS 15 or later:\n\nWindows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install.\n\n# Install\n\nEvery release, with a SHA-256 checksum for each build, is on GitHub Releases.\n\nLive on-device transcription (Soniqo, Apple Speech) needs a supported Apple Silicon Mac. Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux (on x86-64, a CPU with AVX2, FMA, F16C, and BMI2), in batches rather than live. On Intel Macs, use a local transcription server or a provider you choose.\n\n# APT repository (Debian and Ubuntu)\n\nNew releases then arrive through apt upgrade. Next, record your first meeting.",
+   "readme_chars": 2789,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 11,
+   "full_name": "aquasecurity/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "language": "Go",
+   "stars": 41120,
+   "forks": 1091,
+   "stars_today": 323,
+   "topics": [
+    "containers",
+    "devsecops",
+    "docker",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "iac",
+    "infrastructure-as-code",
+    "kubernetes",
+    "misconfiguration",
+    "security",
+    "security-tools",
+    "vulnerability",
+    "vulnerability-detection",
+    "vulnerability-scanners"
+   ],
+   "readme_excerpt": "Trivy (pronunciation) is a comprehensive and versatile security scanner. Trivy has scanners that look for security issues, and targets where it can find those issues.\n\nTargets (what Trivy can scan):\n\nScanners (what Trivy can find there):\n\n• OS packages and software dependencies in use (SBOM)\n\n• IaC issues and misconfigurations\n\n• Sensitive information and secrets\n\nTrivy supports most popular programming languages, operating systems, and platforms. For a complete list, see the [Scanning Coverage] page.\n\nTo learn more, go to the Trivy homepage for feature highlights, or to the Documentation site for detailed information.\n\n# Quick Start\n\n# Get Trivy\n\nTrivy is available in most common distribution channels. The full list of installation options is available in the [Installation] page. Here are a few popular examples:\n\n• See [Installation] for more",
+   "readme_chars": 5239,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 12,
+   "full_name": "vllm-project/vllm-ascend",
+   "url": "https://github.com/vllm-project/vllm-ascend",
+   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "language": "Python",
+   "stars": 3517,
+   "forks": 3080,
+   "stars_today": 22,
+   "topics": [
+    "inference",
+    "llm",
+    "llm-serving",
+    "llmops",
+    "mlops",
+    "model-serving",
+    "transformer",
+    "vllm"
+   ],
+   "readme_excerpt": "• [2026/12] We released the new post release v0.30.0.post2! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.\n\n• [2026/10] We released the new official version v0.30.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.\n\n• [2026/08] We released the new official version v0.23.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.\n\n• [2026/05] We released the new official version v0.18.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.\n\n• [2026/02] We released the new official version v0.13.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.\n\n• [2025/12] We released the new official version v0.11.0! Please follow the official guide to start using vLLM Ascend Plugin on Ascend.\n\n• [2025/09] We released the new official version v0.9.1! Please follow the official guide to start deploying large-scale Expert Parallelism (EP) on Ascend.",
+   "readme_chars": 9296,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "rank": 13,
+   "full_name": "NVIDIA/physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "language": "Python",
+   "stars": 3844,
+   "forks": 894,
+   "stars_today": 38,
+   "topics": [
+    "cfd",
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "nvidia-warp",
+    "pde",
+    "physics",
+    "physics-ai",
+    "pytorch",
+    "scientific-machine-learning",
+    "sciml",
+    "structural-engineering",
+    "weather"
+   ],
+   "readme_excerpt": "Build, train, and scale physics AI models with PyTorch.\n\nNVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for science and engineering. It provides reusable library components and end-to-end training recipes.\n\nFor CUDA 12, a basic install, optional features, or source setup, refer to\n\n# PhysicsNeMo in Action\n\nUnified external aerodynamics : train and compare current surface and volume models StormCast : generative regional weather forecasting Underfill dispensing : transient epoxy-interface prediction with GeoTransolver Crash dynamics : transient surrogates on deforming meshes Diffusion FWI : guided generative full-waveform inversion Cardiovascular flow : reduced-order prediction with MeshGraphNet Data-center airflow : real-time temperature and airflow prediction with a 3D U-Net surrogate Metal sintering : graph-based deformation prediction",
+   "readme_chars": 21098,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  }
+ ]
+}
