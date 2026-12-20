@@ -1,0 +1,574 @@
+{
+ "date": "2026-12-20",
+ "tab": "trending",
+ "status": "ok",
+ "model": "claude-haiku-4-5",
+ "prompt_version": "v2",
+ "temperature": 0.0,
+ "category_counts": {
+  "LLM·에이전트": 0,
+  "AI/ML (그 외)": 0,
+  "Web·Frontend": 0,
+  "DevTools·CLI": 0,
+  "Infra·Cloud·DevOps": 0,
+  "Data·DB": 0,
+  "Security": 0,
+  "Mobile·Desktop 앱": 0,
+  "학습자료": 0,
+  "기타": 14
+ },
+ "repos": [
+  {
+   "rank": 1,
+   "full_name": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "language": "Python",
+   "stars": 3013,
+   "forks": 289,
+   "stars_today": 351,
+   "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+   ],
+   "readme_excerpt": "GNM: Generative aNthropometric Model and Ecosystem\n\n[ 🌐 Project Webpage ]\n\nWelcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model.\n\n3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack.\n\nOur roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently includes GNM Head, our high-fidelity statistical 3D model of the human head, and GNM Prediction, our monocular inference and fitting suite.\n\nThe ecosystem is released under the Apache 2.0 permissive license suitable for both non-commercial and commercial applications.",
+   "readme_chars": 7172,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 2,
+   "full_name": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "language": "TypeScript",
+   "stars": 5389,
+   "forks": 343,
+   "stars_today": 1319,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "readme_excerpt": "Watch with sound · 60 seconds · 1080p60 ·\n\nCinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it.\n\nThis one-minute showcase was made with Studio. The clips are examples of films you can make.\n\nTry the edit · Study the cut ·\n\n# Install Studio\n\nChoose one installation method. For the standalone skill, run this in your terminal.\n\nOr copy skills/cinetic-studio into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a .skill file. Pick one. Keep the folder name and contents intact.\n\n# Codex and Claude Code plugins\n\nBoth plugins include Studio and the Cinetic 2 Remotion kit. For new films, ask your agent to use Cinetic Studio. Existing projects can continue using cinetic.\n\nCodex CLI · Run these commands in your terminal.",
+   "readme_chars": 5987,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 3,
+   "full_name": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "language": "Python",
+   "stars": 52192,
+   "forks": 7598,
+   "stars_today": 91,
+   "topics": [
+    "agent-skills",
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflows",
+    "antigravity",
+    "antigravity-skills",
+    "claude-code",
+    "claude-code-skills",
+    "codex-cli",
+    "codex-skills",
+    "cursor",
+    "cursor-skills",
+    "developer-tools",
+    "gemini-cli",
+    "gemini-skills",
+    "kiro",
+    "mcp",
+    "skill-library"
+   ],
+   "readme_excerpt": "# Agentic Awesome Skills | AI Skills & AAS Core\n\n&#8201; &#8201; &#8201; &#8201; &#8201;\n\nAgentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.\n\n# Start here\n\nInstall AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?”\n\n• Browse the catalog by topic or explore the full index on GitHub.\n\n• Install individual skills with GitHub CLI and pin them to a release.\n\n• Run AAS Core locally with Codex or Claude Code.\n\n# Compatible tools\n\n# About the project\n\n• Name · Agentic Awesome Skills (AAS), formerly Antigravity Awesome Skills.\n\n• Official links · GitHub repository · aaskills.tech · Workbench\n\n• Licenses · MIT for original code, CC BY 4.0 for original writing. Third-party terms apply to imported skills.",
+   "readme_chars": 170553,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 4,
+   "full_name": "HiveForensics-AI/knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "language": "JavaScript",
+   "stars": 480,
+   "forks": 275,
+   "stars_today": 21,
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "deterministic-search",
+    "gemini-cli-extension",
+    "knolo",
+    "knowledge-bases",
+    "knowledge-sharing",
+    "llm",
+    "local-first-ai",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "provenance",
+    "rag",
+    "retrieval-engineering",
+    "verifiable-ai"
+   ],
+   "readme_excerpt": "# Knolo\n\nKnolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used.\n\nOne agent packs knowledge into a file. Another agent mounts that file on its own machine. The pin is the digest. A query returns a receipt id and the state root. The receipt file stays on the machine that ran the query. It is an integrity check. It does not mean a claim is proven. The next agent checks the mounted image against its pin. Knolo does not call a model, and it does not run the agent. The short guide is two agents sharing knowledge.\n\n> Knowledge should be an asset you can inspect, verify, migrate, and run—not opaque context trapped inside an application.\n\nV6 · KAR · V5 Knowledge Images · V4 compatible · Local-first · Deterministic · Verifiable",
+   "readme_chars": 28692,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 5,
+   "full_name": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "language": "Shell",
+   "stars": 353106,
+   "forks": 29931,
+   "stars_today": 1170,
+   "topics": [],
+   "readme_excerpt": "# Skills For Real Engineers\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\n\nIf you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:\n\nSign Up To The Newsletter\n\n# Installation (30-second setup)\n\nA plugin updates itself. skills.sh copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.\n\n# 1. Get the skills\n\nUpdates itself by default.\n\nUpdates itself at startup.\n\nGitHub Copilot (CLI and VS Code)",
+   "readme_chars": 15833,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 5,
+   "is_new": false
+  },
+  {
+   "rank": 6,
+   "full_name": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "language": "Python",
+   "stars": 66219,
+   "forks": 11641,
+   "stars_today": 382,
+   "topics": [
+    "advanced-driver-assistance-systems",
+    "driver-assistance-systems",
+    "robotics"
+   ],
+   "readme_excerpt": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system in 325+ supported cars.\n\nTry it on a comma four\n\nQuick start: bash <(curl -fsSL openpilot.comma.ai)\n\n# Using openpilot in a car\n\nTo use openpilot in a car, you need four things:\n\n• Supported Device: a comma four, available at comma.ai/shop/comma-four.\n\n• Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version.\n\n• Supported Car: Ensure that you have one of the 325+ supported cars.\n\n• Car Harness: You will also need a car harness to connect your comma four to your car.\n\nWe have detailed instructions for how to install the harness and device in a car. Note that it's possible to run openpilot on other hardware, although it's not plug-and-play.\n\n# Branches\n\nRunning master and other branches directly is supported, but it's recommended to run one of the following prebuilt branches:",
+   "readme_chars": 6569,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 7,
+   "full_name": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "language": "Rust",
+   "stars": 11127,
+   "forks": 907,
+   "stars_today": 595,
+   "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source",
+    "privacy",
+    "rust",
+    "sqlite",
+    "typescript",
+    "whisper"
+   ],
+   "readme_excerpt": "The local-first, open-source AI notepad for meetings.\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nOn macOS 15 or later:\n\nWindows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install.\n\n# Install\n\nEvery release, with a SHA-256 checksum for each build, is on GitHub Releases.\n\nLive on-device transcription (Soniqo, Apple Speech) needs a supported Apple Silicon Mac. Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux (on x86-64, a CPU with AVX2, FMA, F16C, and BMI2), in batches rather than live. On Intel Macs, use a local transcription server or a provider you choose.\n\n# APT repository (Debian and Ubuntu)\n\nNew releases then arrive through apt upgrade. Next, record your first meeting.",
+   "readme_chars": 2789,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 8,
+   "full_name": "NVIDIA/physicsnemo",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "language": "Python",
+   "stars": 4145,
+   "forks": 908,
+   "stars_today": 304,
+   "topics": [
+    "cfd",
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "nvidia-warp",
+    "pde",
+    "physics",
+    "physics-ai",
+    "pytorch",
+    "scientific-machine-learning",
+    "sciml",
+    "structural-engineering",
+    "weather"
+   ],
+   "readme_excerpt": "Build, train, and scale physics AI models with PyTorch.\n\nNVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for science and engineering. It provides reusable library components and end-to-end training recipes.\n\nFor CUDA 12, a basic install, optional features, or source setup, refer to\n\n# PhysicsNeMo in Action\n\nUnified external aerodynamics : train and compare current surface and volume models StormCast : generative regional weather forecasting Underfill dispensing : transient epoxy-interface prediction with GeoTransolver Crash dynamics : transient surrogates on deforming meshes Diffusion FWI : guided generative full-waveform inversion Cardiovascular flow : reduced-order prediction with MeshGraphNet Data-center airflow : real-time temperature and airflow prediction with a 3D U-Net surrogate Metal sintering : graph-based deformation prediction",
+   "readme_chars": 21098,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 9,
+   "full_name": "antirez/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "language": "C",
+   "stars": 24878,
+   "forks": 2448,
+   "stars_today": 77,
+   "topics": [],
+   "readme_excerpt": "DwarfStar aims to be the best way to run a few excellent large language models on consumer hardware (that is, hardware that people can actually own). To reach this goal, we are building a small native inference engine optimized first for DeepSeek V4 Flash (including the experimental vision model), DeepSeek V4.1 Flash (Metal, and text inference on CUDA), Mistral 5 Nano and Flash (text and vision on Metal, CUDA and ROCm), and additionally GLM 5.2 and 5.3, GLM 5.3 Flash and DeepSeek V4 PRO, and Qwen3.8 Flash Next (Metal, CUDA and ROCm on Strix Halo). If you want a smaller model that answers quickly, we also support Qwen4-35B-A3B for text and images on Metal, CUDA and ROCm. The code is self-contained and deliberately narrow, not a general GGUF runner: you need to use the GGUF files the project produces, that are part of the project",
+   "readme_chars": 17855,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 10,
+   "full_name": "0x4m4/hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "language": "Python",
+   "stars": 15783,
+   "forks": 3272,
+   "stars_today": 299,
+   "topics": [
+    "0x4m4",
+    "ai",
+    "ai-agents",
+    "ai-cybersecurity",
+    "ai-hacking",
+    "ai-penetration-testing",
+    "ai-security-tool",
+    "artificial-intelligence",
+    "ctf-tools",
+    "generative-ai",
+    "hexstrike",
+    "kali-linux",
+    "kali-tools",
+    "llm",
+    "llm-integration",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "pentesting",
+    "pentesting-tools"
+   ],
+   "readme_excerpt": "# HexStrike AI MCP Agents v6.0\n\n# AI-Powered MCP Cybersecurity Automation Platform\n\nAdvanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents\n\nOwned & developed by OTT Cybersecurity LLC\n\n📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference\n\n# Follow Our Social Accounts\n\n# Architecture Overview\n\nHexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence.\n\n# How It Works\n\n• AI Agent Connection - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol\n\n• Intelligent Analysis - Decision engine analyzes targets and selects optimal testing strategies\n\n• Autonomous Execution - AI agents execute comprehensive security assessments\n\n• Real-time Adaptation - System adapts based on results and discovered vulnerabilities\n\n• Advanced Reporting - Visual output with vulnerability cards and risk analysis",
+   "readme_chars": 28615,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 11,
+   "full_name": "seemoo-lab/openhaystack",
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+   "language": "Swift",
+   "stars": 14984,
+   "forks": 753,
+   "stars_today": 128,
+   "topics": [
+    "airtag",
+    "apple",
+    "bluetooth",
+    "find-my",
+    "location-tracker",
+    "macos",
+    "microbit",
+    "offline-finding",
+    "reverse-engineering"
+   ],
+   "readme_excerpt": "# OpenHaystack\n\nOpenHaystack is a framework for tracking personal Bluetooth devices via Apple's massive Find My network. Use it to create your own tracking _tags_ that you can append to physical objects (keyrings, backpacks, ...) or integrate it into other Bluetooth-capable devices such as notebooks.\n\n# Table of contents\n\n• How to use _OpenHaystack_?\n\n• How does Apple's Find My network work?\n\n• How to track other Bluetooth devices?\n\n# What is _OpenHaystack_?\n\nOpenHaystack is an application that allows you to create your own accessories that are tracked by Apple's Find My network. All you need is a Mac and a BBC micro:bit or any other Bluetooth-capable device. By using the app, you can track your accessories anywhere on earth without cellular coverage. Nearby iPhones will discover your accessories and upload their location to Apple's servers when they have a network connection.",
+   "readme_chars": 11350,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 12,
+   "full_name": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "description": "High performance self-hosted photo and video management solution.",
+   "language": "TypeScript",
+   "stars": 122355,
+   "forks": 7959,
+   "stars_today": 165,
+   "topics": [
+    "backup-tool",
+    "flutter",
+    "google-photos",
+    "google-photos-alternative",
+    "javascript",
+    "mobile-app",
+    "nestjs",
+    "nodejs",
+    "photo-gallery",
+    "photos",
+    "photos-management",
+    "self-hosted",
+    "svelte",
+    "sveltekit",
+    "typescript",
+    "videos"
+   ],
+   "readme_excerpt": "High performance self-hosted photo and video management solution\n\n> ⚠️ Always follow 3-2-1 backup plan for your precious photos and videos!\n\n> You can find the main documentation, including installation guides, at https://immich.app/.\n\n# Links\n\n# Demo\n\nAccess the demo here. For the mobile app, you can use https://demo.immich.app for the Server Endpoint URL.\n\n# Login credentials\n\n# Features\n\n# Translations\n\nRead more about translations here.",
+   "readme_chars": 3471,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 13,
+   "full_name": "google-gemini/gemini-skills",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "language": "Python",
+   "stars": 7133,
+   "forks": 719,
+   "stars_today": 464,
+   "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+   ],
+   "readme_excerpt": "# Gemini API skills\n\nA library of skills for the Gemini API, SDK and model interactions.\n\n# About\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software dev is fast paced and changes often, where new libraries are launched every day and best practices evolve quickly.\n\nThis leaves a knowledge gap that language models can't solve on their own. For example, models don't know about themselves when they're trained, and they aren't necessarily aware of subtle changes in best practices (like [thought\n\nSkills are a lightweight technique for adding relevant context to your agents. This repo contains skills related to building apps powered by the Gemini API.\n\n# Performance\n\nOur evaluations found that adding this skill improved an agent's ability to generate correct API code following best practices to 87% with Gemini 3 Flash and 96% with Gemini 3.1 Pro. For more details, see our blog post: Closing the knowledge gap with agent skills.",
+   "readme_chars": 5821,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 14,
+   "full_name": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "language": "Python",
+   "stars": 40741,
+   "forks": 6574,
+   "stars_today": 78,
+   "topics": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "python",
+    "quantitative-finance",
+    "trading"
+   ],
+   "readme_excerpt": "Vibe-Trading: Your Personal Trading Agent\n\nOne Command to Empower Your Agent with Comprehensive Trading Capabilities\n\n📄 Read the Technical Report &nbsp;\n\nGitHub topic rankings by stars · Nov 4, 2026 #3 Algorithmic Trading &nbsp;·&nbsp;\n\nAPI / MCP &nbsp;&middot;&nbsp;\n\n🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank , built with Game-Anything .\n\n# 📰 News\n\n• 2026-12-19 🚀 v0.1.21 — A rebuilt research and trading engine. pip install -U vibe-trading-ai==0.1.21\n\n• The cleanup is complete. External pull requests are welcome again.",
+   "readme_chars": 122501,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  }
+ ]
+}
