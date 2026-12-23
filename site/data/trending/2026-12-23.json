@@ -1,0 +1,797 @@
+{
+ "date": "2026-12-23",
+ "tab": "trending",
+ "status": "ok",
+ "model": "claude-haiku-4-5",
+ "prompt_version": "v2",
+ "temperature": 0.0,
+ "category_counts": {
+  "LLM·에이전트": 0,
+  "AI/ML (그 외)": 0,
+  "Web·Frontend": 0,
+  "DevTools·CLI": 0,
+  "Infra·Cloud·DevOps": 0,
+  "Data·DB": 0,
+  "Security": 0,
+  "Mobile·Desktop 앱": 0,
+  "학습자료": 0,
+  "기타": 21
+ },
+ "repos": [
+  {
+   "rank": 1,
+   "full_name": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "language": "Python",
+   "stars": 9132,
+   "forks": 797,
+   "stars_today": 2518,
+   "topics": [],
+   "readme_excerpt": "Run AI agents across multiple desktops from one terminal.\n\nNOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes.\n\nNOCA provides the agent and tools to configure, run, and inspect experiments. NVIDIA OpenShell provides the sandbox the agent runs in, with runtime controls for filesystem and network access. The target machine is separate from the agent sandbox; its controllers act through the target user's session.\n\nAn example experiment with eight VMs, eight sandboxes and eight tasks running in parallel, scripted from one terminal.\n\nStart with the quickstart to set up NOCA, run your first task, and inspect its answer and recorded actions. Then choose a task from the repeatable examples.",
+   "readme_chars": 16737,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 2,
+   "full_name": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "language": "Python",
+   "stars": 8347,
+   "forks": 752,
+   "stars_today": 2312,
+   "topics": [
+    "3dmm",
+    "digital-human",
+    "gnm",
+    "parametric-model"
+   ],
+   "readme_excerpt": "GNM: Generative aNthropometric Model and Ecosystem\n\n[ 🌐 Project Webpage ]\n\nWelcome to the GNM Ecosystem repository. GNM - pronounced as genome (/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most accurate and complete 3D parametric human model.\n\n3D Morphable Models (3DMMs) are widely used across computer vision, computer graphics, and generative AI for representing human geometry and appearance. GNM introduces a state-of-the-art family of parametric statistical human models and its associated perception stack.\n\nOur roadmap includes releasing a comprehensive suite of statistical models complemented by perception and analysis technology. Our open-source release currently includes GNM Shape (GNM Head, our high-fidelity statistical 3D model of the human head, and a preview of GNM Body, our unified 3D model of the full human body, head, and hands) and GNM Head Prediction, our monocular inference and fitting suite.",
+   "readme_chars": 7662,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 4,
+   "is_new": false
+  },
+  {
+   "rank": 3,
+   "full_name": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "language": "C++",
+   "stars": 12212,
+   "forks": 1293,
+   "stars_today": 568,
+   "topics": [
+    "ai-infra",
+    "distributed-file-system",
+    "erasure-coding",
+    "kvcache",
+    "rdma"
+   ],
+   "readme_excerpt": "# Fire-Flyer File System (3FS)\n\n> Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.\n\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:\n\n• Disaggregated Architecture: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner.\n\n• Strong Consistency: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.",
+   "readme_chars": 15917,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 4,
+   "full_name": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "language": "Python",
+   "stars": 8075,
+   "forks": 804,
+   "stars_today": 324,
+   "topics": [],
+   "readme_excerpt": "# Reverse API Engineer\n\n> Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses.\n\n# How it works\n\n• You give it a website and a goal (\"fetch all Apple jobs\").\n\n• A browser visits the site, either driven by you or by an AI agent.\n\n• Network traffic is captured to a HAR file.\n\n• Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C#, PHP, Ruby, C, or PowerShell.\n\nNo more manually opening DevTools, copying cURL commands, and gluing together a client.\n\n# RAE Desktop preview\n\nWatch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.\n\nWatch the full-resolution demo (46 seconds, 4.8 MB)",
+   "readme_chars": 20211,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 5,
+   "full_name": "google/skills",
+   "url": "https://github.com/google/skills",
+   "description": "Agent Skills for Google products and technologies",
+   "language": "Python",
+   "stars": 26785,
+   "forks": 2232,
+   "stars_today": 117,
+   "topics": [
+    "google",
+    "googlecloud",
+    "skills"
+   ],
+   "readme_excerpt": "# Agent Skills\n\nThis repository contains Agent Skills for Google products and technologies, including Google Cloud.\n\n# Installation\n\nWhen prompted, select specific skills or all skills, the target agents to configure, and the installation scope (project or global).\n\nIf npx is not available in your environment, install Node.js, which includes npm and npx.\n\n# Updating Skills\n\nTo update previously installed skills to the latest versions, run the following\n\nThis command gives you an option to also remove obsolete skills.\n\n# Available Skills\n\n• Getting started with Google Cloud\n\n• Authenticating and Authorizing to Google Cloud (IAM)\n\n• Google Cloud Recipe: Foundation Builder\n\n• Onboarding to Google Cloud\n\n• Google Cloud solution-architecture workflow\n\n• Agent Gateway multi-agent security\n\n• Agentic analytics across cloud providers and data types\n\n• Borderless open data lakehouse agentic AI system\n\n• Build and deploy AI agents on Google Cloud\n\n• Dynamic Hybrid Search using AlloyDB",
+   "readme_chars": 25900,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 6,
+   "full_name": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "language": "Python",
+   "stars": 54259,
+   "forks": 7777,
+   "stars_today": 828,
+   "topics": [
+    "agent-skills",
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflows",
+    "antigravity",
+    "antigravity-skills",
+    "claude-code",
+    "claude-code-skills",
+    "codex-cli",
+    "codex-skills",
+    "cursor",
+    "cursor-skills",
+    "developer-tools",
+    "gemini-cli",
+    "gemini-skills",
+    "kiro",
+    "mcp",
+    "skill-library"
+   ],
+   "readme_excerpt": "# Agentic Awesome Skills | AI Skills & AAS Core\n\n&#8201; &#8201; &#8201; &#8201; &#8201;\n\nAgentic Awesome Skills is a library of 3,913+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.\n\n# Start here\n\nInstall AAS Core for Codex and ChatGPT ↗ Find and compare skills without leaving your chat. Try “Which skill should I use for an accessibility audit of my website?”\n\n• Browse the catalog by topic or explore the full index on GitHub.\n\n• Install individual skills with GitHub CLI and pin them to a release.\n\n• Choose skills for a project or compare writing and marketing workflows.\n\n• Connect a remote MCP client in Cursor, VS Code, Claude Code or Codex for read-only access to the full catalog.\n\n• Run AAS Core locally with Codex or Claude Code.",
+   "readme_chars": 177928,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 4,
+   "is_new": false
+  },
+  {
+   "rank": 7,
+   "full_name": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "language": "Python",
+   "stars": 42531,
+   "forks": 6760,
+   "stars_today": 838,
+   "topics": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "python",
+    "quantitative-finance",
+    "trading"
+   ],
+   "readme_excerpt": "Vibe-Trading: Your Personal Trading Agent\n\nOne Command to Empower Your Agent with Comprehensive Trading Capabilities\n\n📄 Read the Technical Report &nbsp;\n\nGitHub topic rankings by stars · Nov 4, 2026 #3 Algorithmic Trading &nbsp;·&nbsp;\n\nAPI / MCP &nbsp;&middot;&nbsp;\n\n🎮 What if you ran the central bank? Set interest rates, fight inflation, and avoid a recession in Twelve Months at the Bank , built with Game-Anything .\n\n# 📰 News\n\n• 2026-12-23 🔎 Find a previous answer even if you forgot the chat title. Search message text from the sidebar or press Ctrl+K (⌘K on Mac). In a long chat, open Jump to a question beside the model picker, type a keyword and press Enter to go to the most recent matching question.\n\n• Daily prices in chat. When a lookup returns a complete, verified daily series, the chart shows the source, dates and first and last closing prices. It leaves out warm-up data and prices after the requested end date.",
+   "readme_chars": 125634,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 8,
+   "full_name": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "description": "the LLM vulnerability scanner",
+   "language": "Python",
+   "stars": 12587,
+   "forks": 1879,
+   "stars_today": 1025,
+   "topics": [
+    "ai",
+    "llm-evaluation",
+    "llm-security",
+    "security-scanners",
+    "vulnerability-assessment"
+   ],
+   "readme_excerpt": "# garak, LLM vulnerability scanner\n\nGenerative AI Red-teaming & Assessment Kit\n\ngarak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Framework, garak does somewhat similar things.\n\ngarak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.\n\ngarak's a free tool. We love developing it and are always interested in adding functionality to support applications.\n\n# Get started\n\n# > User guide: reference.garak.ai\n\n# > Discord: discord.gg/uVch4puUCs\n\n# > Project links & home: garak.ai\n\n# > Twitter: @garak_llm\n\n# > DEF CON talk: slides\n\n# How garak works\n\ngarak is built from a few kinds of plugins:\n\n• generators connect garak to the system you're testing",
+   "readme_chars": 13206,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 9,
+   "full_name": "google-research/harness2",
+   "url": "https://github.com/google-research/harness2",
+   "description": "",
+   "language": "Python",
+   "stars": 32548,
+   "forks": 3213,
+   "stars_today": 510,
+   "topics": [],
+   "readme_excerpt": "Recursive Agent Harnessing for an Open World\n\nA harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. Harnessing is the process of optimizing that system.\n\nHarness² is a plug-and-play framework for recursive agent harnessing in an open world, where agents encounter tasks unseen during harness design. It connects two levels of recursion while keeping model weights fixed:\n\n• Task-level recursion refines the execution harness for the current task\n\nthrough a contrastive Propose–Probe–Compose step: propose edits, probe their effects on the same task, and compose a refined harness from behavioral contrasts between executions, without ground-truth feedback.\n\n• Harnessing-level recursion updates a persistent improvement harness\n\nwith adopted harnesses and evidence-supported lessons from each task to guide",
+   "readme_chars": 7170,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "레포 설명 없음",
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": false
+  },
+  {
+   "rank": 10,
+   "full_name": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "language": "Go",
+   "stars": 60066,
+   "forks": 4656,
+   "stars_today": 63,
+   "topics": [
+    "agent",
+    "agent-skills",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context"
+   ],
+   "readme_excerpt": "# What is Open Code Review?\n\nOpen Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started.\n\nIt reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codebase, inspect other changed files for context, and produce deep reviews — not just surface-level diff feedback. Beyond diff review, ocr scan reviews entire files for auditing unfamiliar codebases or directories that have no meaningful diff.\n\nVisit the official website for more details.",
+   "readme_chars": 13590,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 11,
+   "full_name": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "description": "The #1 Open Source Pentest Harness",
+   "language": "TypeScript",
+   "stars": 5107,
+   "forks": 792,
+   "stars_today": 1089,
+   "topics": [
+    "agents",
+    "ai",
+    "cybersecurity",
+    "hacking",
+    "llm",
+    "pentest",
+    "sast",
+    "security"
+   ],
+   "readme_excerpt": "# OpenHack\n\nOpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.\n\nOpenHack does two things:\n\n• Source scans map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself.\n\n• Pentests test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See Pentests and the benchmarks.\n\nScan history, findings, notes, and configuration stay in your local workspace. No account is needed. The selected AI provider processes the source excerpts or requests needed for each review.\n\n# Install\n\nOn macOS or Linux:",
+   "readme_chars": 23132,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 12,
+   "full_name": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "language": "HTML",
+   "stars": 13232,
+   "forks": 1397,
+   "stars_today": 920,
+   "topics": [],
+   "readme_excerpt": "# Agent Skills\n\nThese are the skills I open sourced from my landing pages, games and films. Give a linked SKILL.md to Codex, Claude Code or Cursor with the page or scene you want to build.\n\nAt DesignCode, I teach courses on using AI tools to build apps and games.\n\n# Skills from the cover\n\n# Rain Hollow\n\nI built Rain Hollow, an old-school Diablo-inspired game with procedural dungeons, using Astra 6.3. I used Muse Video 2 to study how the bosses move, then rebuilt the attacks in Three.js.\n\n• Game Bosses — Give the Keywarden a chain you can dodge, block or stop with a gate. Build four fights with different ways to win.\n\n• Video to Animations — Turn a five-second clip into a playable throw. Keep the grip on the chain and stagger the Rogue’s seven knives.\n\n• Procedural Dungeons — Generate five kinds of floors and test every path, including the second bridge across a flooded cave.\n\nHow I built Rain Hollow · Install all three and replay the fight",
+   "readme_chars": 60375,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 2,
+   "is_new": false
+  },
+  {
+   "rank": 13,
+   "full_name": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "language": "Rust",
+   "stars": 23775,
+   "forks": 2780,
+   "stars_today": 338,
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude",
+    "cli",
+    "coding-agent",
+    "llm",
+    "mcp",
+    "openai",
+    "rust",
+    "terminal",
+    "tui"
+   ],
+   "readme_excerpt": "# jcode\n\nRun agents in parallel with one shared background process.\n\njcode performance demonstration (1x speed)\n\n# Installation\n\nWindows: Open PowerShell (not Git Bash) and run:\n\nThe installer picks x64 or ARM64 automatically. You can use your existing terminal. See Windows setup and troubleshooting if jcode is not found.\n\nWant to switch to prereleases (Linux x86_64) and live-update running sessions? Run:\n\nAlready on a recent build? You can also run jcode update --prerelease (or /update prerelease inside jcode), and switch back anytime with jcode update --stable (or /update stable). See Update channels and Linux self-dev prereleases.\n\nVideo input: Drop a clip into the terminal or run jcode run --video clip.mp4 'What changes on screen?'. GPT-6.3 Astra with an OpenAI API key can request frames and audio. A ChatGPT/Codex sign-in gets timestamped frames without audio. See video attachments for setup, other models and limits.",
+   "readme_chars": 6034,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 3,
+   "is_new": false
+  },
+  {
+   "rank": 14,
+   "full_name": "twbs/bootstrap",
+   "url": "https://github.com/twbs/bootstrap",
+   "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+   "language": "JavaScript",
+   "stars": 175441,
+   "forks": 78584,
+   "stars_today": 22,
+   "topics": [
+    "bootstrap",
+    "css",
+    "css-framework",
+    "html",
+    "javascript",
+    "sass",
+    "scss"
+   ],
+   "readme_excerpt": "Sleek, intuitive, and powerful front-end framework for faster and easier web development. Explore Bootstrap docs »\n\n# Bootstrap 6\n\nOur default branch is for development of our Bootstrap 6 release. Head to the v5-dev branch to view the readme, documentation, and source code for Bootstrap 5.\n\n# Table of contents\n\n• Bugs and feature requests\n\n# Quick start\n\nSeveral quick start options are available:\n\n• Download the latest release\n\n• Clone the repo: git clone https://github.com/twbs/bootstrap.git\n\n• Install with npm: npm install bootstrap@6.0.0-alpha.2\n\n• Install with yarn: yarn add bootstrap@6.0.0-alpha.2\n\n• Install with Bun: bun add bootstrap@6.0.0-alpha.2\n\n• Install with Composer: composer require twbs/bootstrap:6.0.0-alpha.2\n\n• Install with NuGet: CSS: Install-Package bootstrap Sass: Install-Package bootstrap.sass\n\nRead the Getting started page for information on the framework contents, templates, examples, and more.",
+   "readme_chars": 9153,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 15,
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "language": "Python",
+   "stars": 167497,
+   "forks": 17516,
+   "stars_today": 432,
+   "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "codex",
+    "command-line",
+    "copilot",
+    "cursor-ai",
+    "html5",
+    "kiro",
+    "landing-page",
+    "mobile-ui",
+    "qoder",
+    "react",
+    "tailwindcss",
+    "trae",
+    "ui-design",
+    "uikit",
+    "windsurf-ai"
+   ],
+   "readme_excerpt": "# UI UX Pro Max\n\n🇮🇩 Bahasa Indonesia | 🇻🇳 Tiếng Việt |\n\nAn AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.\n\nIf you find this useful, consider supporting the project:\n\nNextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh\n\nCheck Out Our New Skill:\n\nTurn an idea into a 3D scene worth exploring.\n\nVisual inspiration, not a benchmark. An author-supplied project recorded before this skill existed; its UI contains Vietnamese. Historical footage, not an English demo or a runtime test of the skill — see media provenance .\n\n# What's New in v2.0\n\n# Intelligent Design System Generation\n\nThe flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds.\n\n# How Design System Generation Works\n\n# 194 Industry-Specific Reasoning Rules\n\nThe reasoning engine includes specialized rules for:",
+   "readme_chars": 41049,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 16,
+   "full_name": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "language": "Rust",
+   "stars": 13336,
+   "forks": 1010,
+   "stars_today": 802,
+   "topics": [
+    "ai-notetaker",
+    "byok",
+    "gpui",
+    "local-first",
+    "mcp",
+    "meeting-notes",
+    "notetaking",
+    "open-source",
+    "privacy",
+    "rust",
+    "sqlite",
+    "typescript",
+    "whisper"
+   ],
+   "readme_excerpt": "The local-first, open-source AI notepad for meetings.\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nOn macOS 15 or later:\n\nWindows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install.\n\n# Install\n\nEvery release, with a SHA-256 checksum for each build, is on GitHub Releases.\n\nLive on-device transcription (Soniqo, Apple Speech) needs a supported Apple Silicon Mac. Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux (on x86-64, a CPU with AVX2, FMA, F16C, and BMI2), in batches rather than live. On Intel Macs, use a local transcription server or a provider you choose.\n\n# APT repository (Debian and Ubuntu)\n\nNew releases then arrive through apt upgrade. Next, record your first meeting.",
+   "readme_chars": 2789,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 5,
+   "is_new": false
+  },
+  {
+   "rank": 17,
+   "full_name": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "language": "TypeScript",
+   "stars": 128613,
+   "forks": 16721,
+   "stars_today": 321,
+   "topics": [],
+   "readme_excerpt": "> New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See CONTRIBUTING.md.\n\n# Pi\n\nPi is a minimal, extensible agent harness that you can make your own.\n\nAdapt Pi to your workflows, not the other way around. Customize Pi with extensions, skills, prompt templates, and themes. Bundle them as Pi packages and share via npm or git.\n\nPi ships with powerful defaults but skips features like sub-agents and plan mode. Ask Pi to build what you want, or install a package that does it your way.\n\nUse Pi interactively, automate it in print or JSON mode, control it over RPC, or build apps with the Pi TypeScript SDK. See OpenClaw for a real-world integration.\n\n# Getting started\n\nInstall the command-line interface:\n\nThe installer pins all dependencies and updates Pi with pi update. Alternatively, install directly with npm, which does not pin transitive dependencies:",
+   "readme_chars": 10488,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 18,
+   "full_name": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+   "language": "HTML",
+   "stars": 7539,
+   "forks": 358,
+   "stars_today": 127,
+   "topics": [
+    "design",
+    "motion",
+    "motionskill",
+    "product",
+    "skill",
+    "ui-design",
+    "ux",
+    "ux-design"
+   ],
+   "readme_excerpt": "# Transitions.dev\n\nTransitions.dev is an interactive collection of reusable CSS transitions. Each card on the index page demonstrates a different interaction pattern and ships a copy-ready, portable CSS snippet for each.\n\n# Transitions\n\nEach card has a copy button that emits a self-contained CSS snippet: semantic CSS custom properties on :root, the transition rules namespaced under t- classes, and a @media (prefers-reduced-motion: reduce) guard — so you can paste the snippet into any project and apply it to any component without pulling in demo-specific markup or sizing.\n\n# Install with the CLI (npm)\n\nPull any transition into your project from the terminal — no manual copy:\n\nPro transitions unlock after a passwordless browser sign-in (device flow — no API key in your terminal):\n\nCLI source: cli/ (published as the public transitions-dev package; transitions-pro is the old name and forwards to it — it holds no premium source; Pro recipes are fetched from the authenticated API).",
+   "readme_chars": 7353,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 19,
+   "full_name": "vitejs/vite",
+   "url": "https://github.com/vitejs/vite",
+   "description": "Next generation frontend tooling. It's fast!",
+   "language": "TypeScript",
+   "stars": 84834,
+   "forks": 9340,
+   "stars_today": 42,
+   "topics": [
+    "build-tool",
+    "dev-server",
+    "frontend",
+    "hmr",
+    "vite"
+   ],
+   "readme_excerpt": "# Vite ⚡\n\n> Next Generation Frontend Tooling\n\n• 💡 Instant Server Start\n\n• ⚡️ Lightning Fast HMR\n\n• 🔩 Universal Plugin Interface\n\n• 🔑 Fully Typed APIs\n\nVite (French word for \"quick\", pronounced /viːt/, like \"veet\") is a build tool that aims to provide a faster and leaner development experience for modern web projects. It consists of two major parts:\n\n• A dev server that provides rich feature enhancements over native ES modules, for example extremely fast Hot Module Replacement (HMR).\n\n• A build command that bundles your code with Rolldown, pre-configured to output highly optimized static assets for production.\n\nIn addition, Vite is highly extensible via its Plugin API and JavaScript API with full typing support.\n\nRead the Docs to Learn More.",
+   "readme_chars": 1962,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  },
+  {
+   "rank": 20,
+   "full_name": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "language": "TypeScript",
+   "stars": 10605,
+   "forks": 656,
+   "stars_today": 1949,
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "readme_excerpt": "Watch with sound · 60 seconds · 1080p60 ·\n\nCinetic v3 is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it.\n\nThis one-minute showcase was made with Studio. The clips are examples of films you can make.\n\nTry the edit · Study the cut ·\n\n# Install Studio\n\nChoose one installation method. For the standalone skill, run this in your terminal.\n\nOr copy skills/cinetic-studio into your agent’s skills directory. The v3 download contains the same folder as a ZIP and a .skill file. Pick one. Keep the folder name and contents intact.\n\n# Codex and Claude Code plugins\n\nBoth plugins include Studio and the Cinetic 2 Remotion kit. For new films, ask your agent to use Cinetic Studio. Existing projects can continue using cinetic.\n\nCodex CLI · Run these commands in your terminal.",
+   "readme_chars": 5987,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 5,
+   "is_new": false
+  },
+  {
+   "rank": 21,
+   "full_name": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "description": "real time face swap and one-click video deepfake with only a single image",
+   "language": "Python",
+   "stars": 100799,
+   "forks": 14749,
+   "stars_today": 417,
+   "topics": [
+    "ai",
+    "ai-deep-fake",
+    "ai-face",
+    "ai-webcam",
+    "artificial-intelligence",
+    "deep-fake",
+    "deepfake",
+    "deepfake-webcam",
+    "faceswap",
+    "fake-webcam",
+    "gan",
+    "real-time-deepfake",
+    "realtime",
+    "realtime-deepfake",
+    "realtime-face-changer",
+    "video-deepfake",
+    "webcam",
+    "webcamera"
+   ],
+   "readme_excerpt": "Real-time face swap and video deepfake with a single click and only a single image.\n\n# Disclaimer\n\nThis deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.\n\nWe are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.\n\n• Ethical Use: Users are expected to use this software responsibly and legally. If using a real person's face, obtain their consent and clearly label any output as a deepfake when sharing online.",
+   "readme_chars": 15679,
+   "ai": {
+    "category": "기타",
+    "summary_ko": "",
+    "description_ko": "",
+    "confidence": "low",
+    "confidence_reason": "AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>",
+    "relevant": false,
+    "relevance_reason": "AI 처리 실패",
+    "category_reason": "",
+    "llm_issues": []
+   },
+   "warnings": [
+    "AI 확신 낮음: AI 처리 실패: Error code: 403 - <html><body><h1>403 Forbidden</h1>\nRequest forbidden by administrative rules.\n</body></html>"
+   ],
+   "streak": 1,
+   "is_new": true
+  }
+ ]
+}
